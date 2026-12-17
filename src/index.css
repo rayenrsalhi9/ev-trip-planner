@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Trebuchet MS", sans-serif;
+
+  --color-action: #007afc;
+  --color-action-hover: #3195ff;
+  --color-ink: #0e1012;
+  --color-body: #333943;
+  --color-wash: #f7f9fc;
+  --color-rule: #e0e4ec;
+  --color-control-edge: #d5dae2;
+  --color-secondary-edge: #a0aaba;
+  --color-stage-shade: #eceff5;
+  --color-tag-wash: #cbe4ff;
+
+  --color-success-text: #0f6b43;
+  --color-success-wash: #e8f6ee;
+  --color-success-edge: #b9e2cc;
+  --color-warning-text: #8a4b00;
+  --color-warning-wash: #fff4e0;
+  --color-warning-edge: #f2d29b;
+  --color-danger-text: #a42323;
+  --color-danger-wash: #fdecec;
+  --color-danger-edge: #f2bcbc;
+
+  --shadow-lift: 0px 2px 6px 0px rgba(95, 126, 155, 0.2);
+
+  --radius-badge: 4px;
+  --radius-card: 12px;
+  --radius-stage: 16px;
+}
+
+@layer base {
+  body {
+    color: var(--color-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-ink);
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-action);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 52px;
+    padding: 0 24px;
+    border-radius: 100px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color 0.2s,
+      border-color 0.2s;
+  }
+
+  .btn-primary {
+    background: var(--color-action);
+    border: 1px solid var(--color-action);
+    color: #fff;
+  }
+
+  .btn-primary:hover,
+  .btn-primary:active {
+    background: var(--color-action-hover);
+    border-color: var(--color-action-hover);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    border: 1px solid var(--color-secondary-edge);
+    color: var(--color-ink);
+  }
+
+  .btn-secondary:hover,
+  .btn-secondary:active {
+    border-color: var(--color-ink);
+  }
+
+  .btn-primary:disabled,
+  .btn-secondary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .btn-compact {
+    height: 38px;
+    padding: 0 16px;
+    font-size: 15px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--color-wash);
+    border: 1px solid var(--color-control-edge);
+    border-radius: 4px;
+    padding: 4px 8px;
+    color: var(--color-ink);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid var(--color-rule);
+    border-radius: 12px;
+    box-shadow: var(--shadow-lift);
+    padding: 24px;
+  }
+
+  @media (min-width: 640px) {
+    .card {
+      padding: 32px;
+    }
+  }
+
+  .media-stage {
+    background: linear-gradient(var(--color-stage-shade), var(--color-wash));
+    border-radius: 16px;
+    overflow: hidden;
+  }
+}
