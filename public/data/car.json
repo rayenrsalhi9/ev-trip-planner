@@ -1,0 +1,8 @@
+{
+  "label": "BYD Dolphin Surf",
+  "chemistry": "Lithium-ion (Li-ion)",
+  "capacityKwh": 43.2,
+  "consumptionKwhPer100Km": 13.4,
+  "defaultSoc": 60,
+  "reservePercent": 10
+}

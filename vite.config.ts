@@ -7,6 +7,5 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   test: {
     environment: 'node',
-    passWithNoTests: true,
   },
 })
