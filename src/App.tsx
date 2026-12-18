@@ -1,13 +1,29 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import CarCard from './components/CarCard'
 import MapView from './components/MapView'
+import TripForm from './components/TripForm'
+import { tripCheck } from './lib/battery'
+import { findCorridorStations } from './lib/corridor'
 import { loadAppData } from './lib/data'
-import type { AppData } from './lib/types'
+import { fetchRoute } from './lib/osrm'
+import type { AppData, Place, PlannedTrip } from './lib/types'
+
+const VERDICT_LABELS = {
+  direct: 'Trajet direct possible.',
+  stops: 'Arrêts de recharge nécessaires.',
+  impossible: 'Trajet impossible avec la charge actuelle.',
+} as const
 
 export default function App() {
   const [data, setData] = useState<AppData | null>(null)
   const [dataError, setDataError] = useState(false)
   const [soc, setSoc] = useState(0)
+  const [from, setFrom] = useState<Place | null>(null)
+  const [to, setTo] = useState<Place | null>(null)
+  const [planning, setPlanning] = useState(false)
+  const [planError, setPlanError] = useState<string | null>(null)
+  const [planned, setPlanned] = useState<PlannedTrip | null>(null)
+  const requestIdRef = useRef(0)
 
   const load = useCallback(() => {
     setDataError(false)
@@ -20,6 +36,46 @@ export default function App() {
   }, [])
 
   useEffect(load, [load])
+
+  const canPlan = Boolean(from && to && from.id !== to.id)
+
+  const handlePlan = async () => {
+    if (!canPlan || !from || !to || !data) return
+    const id = ++requestIdRef.current
+    setPlanning(true)
+    setPlanError(null)
+    try {
+      const route = await fetchRoute(from, to)
+      if (id !== requestIdRef.current) return
+      const corridor = findCorridorStations(route.geometry, route.distanceKm, data.stations)
+      setPlanned({ from, to, route, corridor })
+    } catch {
+      if (id !== requestIdRef.current) return
+      setPlanError(
+        "Service d'itinéraire indisponible. Vérifiez votre connexion et réessayez.",
+      )
+    } finally {
+      if (id === requestIdRef.current) setPlanning(false)
+    }
+  }
+
+  const handleSwap = () => {
+    setFrom(to)
+    setTo(from)
+  }
+
+  const result = useMemo(
+    () =>
+      planned && data
+        ? tripCheck({
+            distanceKm: planned.route.distanceKm,
+            corridor: planned.corridor,
+            car: data.car,
+            startSoc: soc,
+          })
+        : null,
+    [planned, data, soc],
+  )
 
   if (dataError) {
     return (
@@ -53,7 +109,33 @@ export default function App() {
         </div>
       </header>
       <main className="mx-auto grid max-w-[1440px] items-start gap-6 px-4 py-6 sm:px-[43.2px] lg:grid-cols-[400px_minmax(0,1fr)]">
-        <CarCard car={data.car} soc={soc} onSocChange={setSoc} />
+        <div className="flex flex-col gap-6">
+          <CarCard car={data.car} soc={soc} onSocChange={setSoc} />
+          <TripForm
+            places={data.municipalities.places}
+            from={from}
+            to={to}
+            onFromChange={setFrom}
+            onToChange={setTo}
+            onSwap={handleSwap}
+            onPlan={handlePlan}
+            planning={planning}
+            canPlan={canPlan}
+          />
+          {planError && (
+            <div
+              role="alert"
+              className="rounded-xl border border-warning-edge bg-warning-wash p-4 text-warning-text"
+            >
+              {planError}
+            </div>
+          )}
+          {result && (
+            <p role="status" className="rounded-xl border border-rule bg-wash p-4 text-body">
+              {VERDICT_LABELS[result.verdict]}
+            </p>
+          )}
+        </div>
         <section
           className="media-stage"
           style={{
