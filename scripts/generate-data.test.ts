@@ -30,6 +30,35 @@ it('buildMunicipalities groups delegations into places with cleaned Arabic names
   expect(m.localities[0].delegation).toBe('Ariana Ville');
 });
 
+it('repairs corrupted locality names and Arabic labels from the API', () => {
+  const corrupted: RawGovernorate[] = [
+    { Name: 'MONASTIR', NameAr: 'المنستير', Value: 'MONASTIR', Delegations: [
+      { Name: 'MOKNINE (Cherahil)', NameAr: 'المنستير (شراحيل)', Value: 'MOKNINE', PostalCode: '5000', Latitude: 35.63, Longitude: 10.9 },
+      { Name: 'MOKNINE (Moknine El Jadida)', NameAr: 'المنستير (المكنين الجديدة)', Value: 'MOKNINE', PostalCode: '5000', Latitude: 35.63, Longitude: 10.9 },
+      { Name: 'MONASTIR (Centre)', NameAr: 'المنستير (المركز)', Value: 'MONASTIR', PostalCode: '5000', Latitude: 35.76, Longitude: 10.8 },
+    ]},
+    { Name: 'MANNOUBA', NameAr: 'منوبة', Value: 'MANNOUBA', Delegations: [
+      { Name: 'EL BATTAN (Ferme NÂ¦7)', NameAr: 'البطان (المزرعة رقم 7)', Value: 'EL BATTAN', PostalCode: '1114', Latitude: 36.8, Longitude: 9.85 },
+    ]},
+    { Name: 'TUNIS', NameAr: 'تونس', Value: 'TUNIS', Delegations: [
+      { Name: 'SIDI EL BECHIR (Maakel EzzaÂ¤M)', NameAr: 'سيدي البشير (معقل الزعيم)', Value: 'SIDI EL BECHIR', PostalCode: '1008', Latitude: 36.78, Longitude: 10.18 },
+    ]},
+    { Name: 'ARIANA', NameAr: 'أريانة', Value: 'ARIANA', Delegations: [
+      { Name: 'SIDI THABET (Bejaoua 2)', NameAr: 'سيدي ثابت (بجا\uFFFD\uFFFDة 2)', Value: 'SIDI THABET', PostalCode: '2020', Latitude: 36.92, Longitude: 10.06 },
+    ]},
+  ];
+  const m = buildMunicipalities(corrupted);
+  expect(m.places.find((p) => p.id === 'MONASTIR::MOKNINE')).toMatchObject({ name: 'Moknine', nameAr: 'المكنين' });
+  const moknine = m.localities.filter((l) => l.delegation === 'Moknine');
+  expect(moknine.map((l) => l.nameAr)).toEqual(['المكنين (شراحيل)', 'المكنين (المكنين الجديدة)']);
+  expect(m.places.find((p) => p.id === 'MONASTIR::MONASTIR')?.nameAr).toBe('المنستير');
+  expect(m.localities.find((l) => l.delegation === 'Monastir')?.nameAr).toBe('المنستير (المركز)');
+  expect(m.governorates.find((g) => g.name === 'Monastir')?.nameAr).toBe('المنستير');
+  expect(m.localities.find((l) => l.delegation === 'El Battan')?.name).toBe('El Battan (Ferme N°7)');
+  expect(m.localities.find((l) => l.delegation === 'Sidi El Bechir')?.name).toBe('Sidi El Bechir (Maakel Ezzaïm)');
+  expect(m.localities.find((l) => l.delegation === 'Sidi Thabet')?.nameAr).toBe('سيدي ثابت (بجاوة 2)');
+});
+
 it('generateStations is deterministic, respects counts, main-city share and locality coordinates', () => {
   const m = buildMunicipalities(raw);
   const a = generateStations(m, 42);

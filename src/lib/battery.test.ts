@@ -126,6 +126,18 @@ describe('tripCheck', () => {
     expect(zero.stops).toEqual([])
   })
 
+  it('keeps a nearer reachable station when the farther one dead-ends on lateral detours', () => {
+    const result = tripCheck({
+      distanceKm: 520,
+      corridor: [cs('near', 235, 2), cs('far', 240, 12)],
+      car,
+      startSoc: 90,
+    })
+    expect(result.verdict).toBe('stops')
+    expect(result.stops.map((s) => s.station.id)).toEqual(['near'])
+    expect(result.finalArrivalSoc).toBeGreaterThanOrEqual(10)
+  })
+
   it('terminates with duplicate progress and never charges at progress 0', () => {
     const result = tripCheck({
       distanceKm: 300,

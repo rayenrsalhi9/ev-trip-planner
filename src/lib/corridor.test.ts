@@ -45,12 +45,26 @@ describe('findCorridorStations', () => {
   })
 
   it('honours the destination exclusion distance', () => {
-    const stations = [st('middle', 36.8, 10.05)]
+    const stations = [
+      st('middle', 36.8, 10.05),
+      st('near-end', 36.8, 10.098),
+    ]
     const progressKm = haversineKm(route[0], { lat: 36.8, lng: 10.05 })
+    const nearEndKm = haversineKm(route[0], { lat: 36.8, lng: 10.098 })
     expect(progressKm).toBeLessThan(total - DESTINATION_EXCLUSION_KM)
-    expect(
-      findCorridorStations(route, progressKm + DESTINATION_EXCLUSION_KM - 0.1, stations),
-    ).toEqual([])
+    expect(total - nearEndKm).toBeLessThan(DESTINATION_EXCLUSION_KM)
     expect(findCorridorStations(route, total, stations).map((s) => s.id)).toEqual(['middle'])
+  })
+
+  it('normalises progress onto the supplied route distance and excludes the scaled destination zone', () => {
+    const stations = [
+      st('middle', 36.8, 10.05),
+      st('near-end', 36.8, 10.098),
+    ]
+    const routeDistanceKm = total * 1.3
+    const result = findCorridorStations(route, routeDistanceKm, stations)
+    expect(result.map((s) => s.id)).toEqual(['middle'])
+    expect(result[0].progressKm).toBeCloseTo((0.5 * routeDistanceKm), 1)
+    expect(result[0].progressKm).toBeGreaterThan(haversineKm(route[0], { lat: 36.8, lng: 10.05 }))
   })
 })

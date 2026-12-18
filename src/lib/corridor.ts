@@ -1,5 +1,5 @@
 import type { CorridorStation, LatLng, Station } from './types'
-import { projectOntoRoute } from './geo'
+import { haversineKm, projectOntoRoute } from './geo'
 
 export const CORRIDOR_KM = 10
 export const DESTINATION_EXCLUSION_KM = 0.5
@@ -10,8 +10,16 @@ export function findCorridorStations(
   stations: Station[],
   maxLateralKm = CORRIDOR_KM,
 ): CorridorStation[] {
+  let geometricTotalKm = 0
+  for (let i = 0; i < route.length - 1; i++) {
+    geometricTotalKm += haversineKm(route[i], route[i + 1])
+  }
+  const scale = geometricTotalKm > 0 ? routeDistanceKm / geometricTotalKm : 0
   return stations
-    .map((station) => ({ ...station, ...projectOntoRoute(route, station) }))
+    .map((station) => {
+      const { progressKm, lateralKm } = projectOntoRoute(route, station)
+      return { ...station, progressKm: progressKm * scale, lateralKm }
+    })
     .filter(
       (station) =>
         station.lateralKm <= maxLateralKm &&

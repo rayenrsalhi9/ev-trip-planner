@@ -78,6 +78,27 @@ function mean(values: number[]): number {
   return values.reduce((sum, v) => sum + v, 0) / values.length;
 }
 
+const CORRUPT_LOCALITY_NAMES: Record<string, string> = {
+  'MANNOUBA::EL BATTAN::EL BATTAN (Ferme NÂ¦7)': 'EL BATTAN (Ferme N°7)',
+  'TUNIS::SIDI EL BECHIR::SIDI EL BECHIR (Maakel EzzaÂ¤M)':
+    'SIDI EL BECHIR (Maakel Ezzaïm)',
+};
+
+const CORRUPT_LOCALITY_NAME_AR: Record<string, string> = {
+  'ARIANA::SIDI THABET::SIDI THABET (Bejaoua 2)': 'سيدي ثابت (بجاوة 2)',
+};
+
+function repairLocality(govValue: string, loc: RawLocality): RawLocality {
+  const key = `${govValue}::${loc.Value}::${loc.Name}`;
+  const name = CORRUPT_LOCALITY_NAMES[key] ?? loc.Name;
+  let nameAr = CORRUPT_LOCALITY_NAME_AR[key] ?? loc.NameAr;
+  // Moknine localities were mislabelled with the Monastir governorate name.
+  if (govValue === 'MONASTIR' && loc.Value === 'MOKNINE' && nameAr.startsWith('المنستير')) {
+    nameAr = `المكنين${nameAr.slice('المنستير'.length)}`;
+  }
+  return name === loc.Name && nameAr === loc.NameAr ? loc : { ...loc, Name: name, NameAr: nameAr };
+}
+
 export function buildMunicipalities(raw: RawGovernorate[]): MunicipalityData {
   const governorates = raw.map((gov) => ({ name: titleCase(gov.Name), nameAr: gov.NameAr }));
   const places: Place[] = [];
@@ -98,7 +119,8 @@ export function buildMunicipalities(raw: RawGovernorate[]): MunicipalityData {
   for (const gov of raw) {
     const governorate = titleCase(gov.Name);
     const byDelegation = new Map<string, RawLocality[]>();
-    for (const loc of gov.Delegations) {
+    for (const sourceLoc of gov.Delegations) {
+      const loc = repairLocality(gov.Value, sourceLoc);
       localities.push(toLocality(loc, governorate));
       const group = byDelegation.get(loc.Value) ?? [];
       group.push(loc);

@@ -1601,7 +1601,7 @@
     {
       "id": "MONASTIR::MOKNINE",
       "name": "Moknine",
-      "nameAr": "المنستير",
+      "nameAr": "المكنين",
       "governorate": "Monastir",
       "governorateAr": "المنستير",
       "lat": 35.6311,
@@ -3027,7 +3027,7 @@
     },
     {
       "name": "Sidi Thabet (Bejaoua 2)",
-      "nameAr": "سيدي ثابت (بجا��ة 2)",
+      "nameAr": "سيدي ثابت (بجاوة 2)",
       "postalCode": "2020",
       "lat": 36.9241,
       "lng": 10.061,
@@ -25490,7 +25490,7 @@
       "governorate": "Mannouba"
     },
     {
-      "name": "El Battan (Ferme Nâ¦7)",
+      "name": "El Battan (Ferme N°7)",
       "nameAr": "البطان (المزرعة رقم 7)",
       "postalCode": "1114",
       "lat": 36.8167,
@@ -28200,7 +28200,7 @@
     },
     {
       "name": "Moknine (Cherahil)",
-      "nameAr": "المنستير (شراحيل)",
+      "nameAr": "المكنين (شراحيل)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28227,7 +28227,7 @@
     },
     {
       "name": "Moknine (Cite El Bassatine)",
-      "nameAr": "المنستير (حي البساتين)",
+      "nameAr": "المكنين (حي البساتين)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28254,7 +28254,7 @@
     },
     {
       "name": "Moknine (Cite El Omrane)",
-      "nameAr": "المنستير (حي العمران)",
+      "nameAr": "المكنين (حي العمران)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28281,7 +28281,7 @@
     },
     {
       "name": "Moknine (Cite Ennasr)",
-      "nameAr": "المنستير (حي النصر)",
+      "nameAr": "المكنين (حي النصر)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28308,7 +28308,7 @@
     },
     {
       "name": "Moknine (Cite Ezzayatine)",
-      "nameAr": "المنستير (حي الزياتين)",
+      "nameAr": "المكنين (حي الزياتين)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28335,7 +28335,7 @@
     },
     {
       "name": "Moknine (Cite Populaire)",
-      "nameAr": "المنستير (الحي الشعبي)",
+      "nameAr": "المكنين (الحي الشعبي)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28362,7 +28362,7 @@
     },
     {
       "name": "Moknine (Cite Trabelsia)",
-      "nameAr": "المنستير (حي الطرابلسية)",
+      "nameAr": "المكنين (حي الطرابلسية)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28389,7 +28389,7 @@
     },
     {
       "name": "Moknine (Cite Zraraa)",
-      "nameAr": "المنستير (حي زرارة)",
+      "nameAr": "المكنين (حي زرارة)",
       "postalCode": "5034",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28578,7 +28578,7 @@
     },
     {
       "name": "Moknine (Amirat El Hojjej)",
-      "nameAr": "المنستير (عميرة الحجاج)",
+      "nameAr": "المكنين (عميرة الحجاج)",
       "postalCode": "5071",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28677,7 +28677,7 @@
     },
     {
       "name": "Moknine (Amirat El Fehoul)",
-      "nameAr": "المنستير (عميرة الفحول)",
+      "nameAr": "المكنين (عميرة الفحول)",
       "postalCode": "5053",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -28704,7 +28704,7 @@
     },
     {
       "name": "Moknine (Amirat Touazra)",
-      "nameAr": "المنستير (عميرة التوازرة)",
+      "nameAr": "المكنين (عميرة التوازرة)",
       "postalCode": "5054",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -29010,7 +29010,7 @@
     },
     {
       "name": "Moknine (Moknine El Jadida)",
-      "nameAr": "المنستير (المكنين الجديدة)",
+      "nameAr": "المكنين (المكنين الجديدة)",
       "postalCode": "5051",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -29028,7 +29028,7 @@
     },
     {
       "name": "Moknine (Menzel Fersi)",
-      "nameAr": "المنستير (منزل فارسي)",
+      "nameAr": "المكنين (منزل فارسي)",
       "postalCode": "5024",
       "lat": 35.6311,
       "lng": 10.9011,
@@ -44228,7 +44228,7 @@
       "governorate": "Tunis"
     },
     {
-      "name": "Sidi El Bechir (Maakel Ezzaâ¤m)",
+      "name": "Sidi El Bechir (Maakel Ezzaïm)",
       "nameAr": "سيدي البشير (معقل الزعيم)",
       "postalCode": "1008",
       "lat": 36.7833,
