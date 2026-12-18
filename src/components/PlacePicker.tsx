@@ -96,7 +96,14 @@ export default function PlacePicker({ label, places, value, onChange }: PlacePic
         value={open ? query : (value?.name ?? '')}
         onFocus={openList}
         onChange={(event) => {
-          setQuery(event.target.value)
+          // A closed input displays value.name; any edit starts a fresh query.
+          const next =
+            !open && value
+              ? event.nativeEvent instanceof InputEvent
+                ? (event.nativeEvent.data ?? '')
+                : ''
+              : event.target.value
+          setQuery(next)
           setOpen(true)
           setActiveIndex(0)
         }}
