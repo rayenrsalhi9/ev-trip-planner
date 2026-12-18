@@ -1,18 +1,15 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import CarCard from './components/CarCard'
+import Itinerary from './components/Itinerary'
 import MapView from './components/MapView'
+import StationList from './components/StationList'
 import TripForm from './components/TripForm'
+import VerdictBanner from './components/VerdictBanner'
 import { tripCheck } from './lib/battery'
 import { findCorridorStations } from './lib/corridor'
 import { loadAppData } from './lib/data'
 import { fetchRoute } from './lib/osrm'
 import type { AppData, Place, PlannedTrip } from './lib/types'
-
-const VERDICT_LABELS = {
-  direct: 'Trajet direct possible.',
-  stops: 'Arrêts de recharge nécessaires.',
-  impossible: 'Trajet impossible avec la charge actuelle.',
-} as const
 
 export default function App() {
   const [data, setData] = useState<AppData | null>(null)
@@ -23,6 +20,7 @@ export default function App() {
   const [planning, setPlanning] = useState(false)
   const [planError, setPlanError] = useState<string | null>(null)
   const [planned, setPlanned] = useState<PlannedTrip | null>(null)
+  const [activeStationId, setActiveStationId] = useState<string | null>(null)
   const requestIdRef = useRef(0)
 
   const load = useCallback(() => {
@@ -49,6 +47,7 @@ export default function App() {
       if (id !== requestIdRef.current) return
       const corridor = findCorridorStations(route.geometry, route.distanceKm, data.stations)
       setPlanned({ from, to, route, corridor })
+      setActiveStationId(null)
     } catch {
       if (id !== requestIdRef.current) return
       setPlanError(
@@ -130,10 +129,22 @@ export default function App() {
               {planError}
             </div>
           )}
-          {result && (
-            <p role="status" className="rounded-xl border border-rule bg-wash p-4 text-body">
-              {VERDICT_LABELS[result.verdict]}
+          {!planned && (
+            <p className="text-sm text-body/70">
+              Choisissez un départ et une destination, puis planifiez votre trajet.
             </p>
+          )}
+          {planned && result && (
+            <div className="flex flex-col gap-4">
+              <VerdictBanner result={result} reservePercent={data.car.reservePercent} />
+              <Itinerary planned={planned} result={result} startSoc={soc} />
+              <StationList
+                planned={planned}
+                result={result}
+                activeStationId={activeStationId}
+                onStationSelect={setActiveStationId}
+              />
+            </div>
           )}
         </div>
         <section
