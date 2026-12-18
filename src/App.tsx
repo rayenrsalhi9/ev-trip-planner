@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import CarCard from './components/CarCard'
 import MapView from './components/MapView'
 import { loadAppData } from './lib/data'
 import type { AppData } from './lib/types'
@@ -6,7 +7,7 @@ import type { AppData } from './lib/types'
 export default function App() {
   const [data, setData] = useState<AppData | null>(null)
   const [dataError, setDataError] = useState(false)
-  const [, setSoc] = useState(0)
+  const [soc, setSoc] = useState(0)
 
   const load = useCallback(() => {
     setDataError(false)
@@ -52,9 +53,7 @@ export default function App() {
         </div>
       </header>
       <main className="mx-auto grid max-w-[1440px] items-start gap-6 px-4 py-6 sm:px-[43.2px] lg:grid-cols-[400px_minmax(0,1fr)]">
-        <section className="card">
-          <h1 className="text-[28px] font-bold">Planificateur de trajet</h1>
-        </section>
+        <CarCard car={data.car} soc={soc} onSocChange={setSoc} />
         <section
           className="media-stage"
           style={{
