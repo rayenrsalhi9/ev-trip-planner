@@ -39,8 +39,8 @@ export default function StationList({
                 <button
                   type="button"
                   onClick={() => onStationSelect(station.id)}
-                  className={`flex w-full flex-col items-start gap-1 px-4 py-3 text-left transition-colors hover:bg-wash ${
-                    stopIndex !== undefined ? 'bg-warning-wash' : 'bg-white'
+                  className={`flex w-full flex-col items-start gap-1 px-4 py-3 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-inset ${
+                    stopIndex !== undefined ? 'bg-warning-wash' : 'bg-white hover:bg-wash'
                   } ${active ? 'ring-2 ring-action ring-inset' : ''}`}
                 >
                   <span className="flex flex-wrap items-center gap-2">

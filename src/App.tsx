@@ -99,16 +99,14 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white">
-      <header className="h-[63px] border-b border-rule bg-white/77 backdrop-blur">
-        <div className="mx-auto flex h-full max-w-[1440px] items-center gap-3 px-4 sm:px-[43.2px]">
-          <span className="text-[19px] font-bold text-ink">
-            Trajet Électrique
-          </span>
+      <header className="sticky top-0 z-40 h-[63px] border-b border-rule bg-white/77 backdrop-blur">
+        <div className="mx-auto flex h-full max-w-[1440px] items-center gap-3 px-4 lg:px-[43.2px]">
+          <h1 className="text-[19px] font-bold text-ink">Trajet Électrique</h1>
           <span className="badge">Tunisie</span>
         </div>
       </header>
-      <main className="mx-auto grid max-w-[1440px] items-start gap-6 px-4 py-6 sm:px-[43.2px] lg:grid-cols-[400px_minmax(0,1fr)]">
-        <div className="flex flex-col gap-6">
+      <main className="mx-auto grid max-w-[1440px] grid-cols-1 items-start gap-4 px-4 py-6 lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-6 lg:px-[43.2px]">
+        <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-6">
           <CarCard car={data.car} soc={soc} onSocChange={setSoc} />
           <TripForm
             places={data.municipalities.places}
@@ -135,25 +133,23 @@ export default function App() {
             </p>
           )}
           {planned && result && (
-            <div className="flex flex-col gap-4">
+            <div className="contents lg:flex lg:flex-col lg:gap-4">
               <VerdictBanner result={result} reservePercent={data.car.reservePercent} />
-              <Itinerary planned={planned} result={result} startSoc={soc} />
-              <StationList
-                planned={planned}
-                result={result}
-                activeStationId={activeStationId}
-                onStationSelect={setActiveStationId}
-              />
+              <div className="order-[6]">
+                <Itinerary planned={planned} result={result} startSoc={soc} />
+              </div>
+              <div className="order-[7]">
+                <StationList
+                  planned={planned}
+                  result={result}
+                  activeStationId={activeStationId}
+                  onStationSelect={setActiveStationId}
+                />
+              </div>
             </div>
           )}
         </div>
-        <section
-          className="media-stage"
-          style={{
-            height: 'calc(100vh - 63px - 48px)',
-            minHeight: 520,
-          }}
-        >
+        <section className="media-stage isolate order-[5] h-[380px] w-full min-w-0 lg:sticky lg:top-[87px] lg:order-none lg:col-start-2 lg:row-start-1 lg:h-[calc(100vh-63px-48px)] lg:min-h-[520px]">
           <MapView
             places={data.municipalities.places}
             localities={data.municipalities.localities}

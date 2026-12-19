@@ -65,7 +65,14 @@ export default function CarCard({ car, soc, onSocChange }: CarCardProps) {
         Autonomie estimée : {formatKm(rangeKm(car, soc))}
       </p>
 
-      <div className="mt-4 h-2 overflow-hidden rounded-full bg-stage-shade">
+      <div
+        className="mt-4 h-2 overflow-hidden rounded-full bg-stage-shade"
+        role="progressbar"
+        aria-label="Niveau de charge de la batterie"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={soc}
+      >
         <div
           className="h-full rounded-full bg-action"
           style={{ width: `${soc}%` }}
@@ -80,7 +87,7 @@ export default function CarCard({ car, soc, onSocChange }: CarCardProps) {
         value={soc}
         onChange={(event) => onSocChange(Number(event.target.value))}
         aria-label="Charge actuelle de la batterie"
-        className="mt-4 w-full accent-[#007afc]"
+        className="mt-4 w-full accent-action"
       />
       <div className="flex justify-between text-xs text-body/70">
         <span>0 %</span>

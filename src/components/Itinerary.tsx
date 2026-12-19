@@ -32,6 +32,9 @@ export default function Itinerary({ planned, result, startSoc }: ItineraryProps)
               Départ
             </p>
             <p className="font-medium text-ink">{planned.from.name}</p>
+            <p className="text-[13px] text-body/70" lang="ar">
+              {planned.from.nameAr}
+            </p>
             <p className="text-sm text-body">{Math.round(startSoc)} %</p>
           </div>
         </li>
@@ -66,6 +69,9 @@ export default function Itinerary({ planned, result, startSoc }: ItineraryProps)
               Destination
             </p>
             <p className="font-medium text-ink">{planned.to.name}</p>
+            <p className="text-[13px] text-body/70" lang="ar">
+              {planned.to.nameAr}
+            </p>
             <p className="text-sm text-body">
               Arrivée prévue à {formatPercent(result.finalArrivalSoc!)}
             </p>

@@ -18,8 +18,10 @@ const ACTION = '#007afc'
 const INK = '#0e1012'
 const BODY = '#333943'
 const WARNING_TEXT = '#8a4b00'
-const AMBER = '#b45309'
+const WHITE = '#ffffff'
+const BORDER = '#d5dae2'
 const SHADOW = '0px 2px 6px 0px rgba(95, 126, 155, 0.2)'
+const MARKER_SHADOW = '0px 2px 6px 0px rgba(95, 126, 155, 0.35)'
 
 const PLUG_SVG =
   '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#007afc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0V8zM12 16v5"/></svg>'
@@ -29,8 +31,8 @@ function cityLabelIcon(place: Place): L.DivIcon {
   Object.assign(label.style, {
     display: 'inline-block',
     transform: 'translate(-50%, -50%)',
-    background: '#fff',
-    border: '1px solid #d5dae2',
+    background: WHITE,
+    border: `1px solid ${BORDER}`,
     borderRadius: '100px',
     padding: '2px 8px',
     color: INK,
@@ -53,7 +55,7 @@ function cityDotIcon(): L.DivIcon {
     transform: 'translate(-50%, -50%)',
     borderRadius: '50%',
     background: ACTION,
-    border: '1px solid #fff',
+    border: `1px solid ${WHITE}`,
   })
   return L.divIcon({ className: '', html: dot, iconSize: [0, 0] })
 }
@@ -83,12 +85,12 @@ function endpointIcon(letter: string, label: string, background: string): L.DivI
     boxSizing: 'border-box',
     borderRadius: '50%',
     background,
-    border: '2px solid #fff',
-    color: '#fff',
+    border: `2px solid ${WHITE}`,
+    color: WHITE,
     fontSize: '13px',
     fontWeight: '700',
     lineHeight: '1',
-    boxShadow: '0px 2px 6px 0px rgba(95, 126, 155, 0.35)',
+    boxShadow: MARKER_SHADOW,
   })
   badge.textContent = letter
 
@@ -98,8 +100,8 @@ function endpointIcon(letter: string, label: string, background: string): L.DivI
     left: '34px',
     top: '50%',
     transform: 'translateY(-50%)',
-    background: '#fff',
-    border: '1px solid #d5dae2',
+    background: WHITE,
+    border: `1px solid ${BORDER}`,
     borderRadius: '100px',
     padding: '2px 8px',
     color: INK,
@@ -131,13 +133,13 @@ function stationIcon(stopIndex: number | undefined): L.DivIcon {
     height: '28px',
     boxSizing: 'border-box',
     borderRadius: '50%',
-    background: recommended ? AMBER : '#fff',
-    border: `2px solid ${recommended ? AMBER : ACTION}`,
-    color: recommended ? '#fff' : ACTION,
+    background: recommended ? WARNING_TEXT : WHITE,
+    border: `2px solid ${recommended ? WARNING_TEXT : ACTION}`,
+    color: recommended ? WHITE : ACTION,
     fontSize: '12px',
     fontWeight: '700',
     lineHeight: '1',
-    boxShadow: '0px 2px 6px 0px rgba(95, 126, 155, 0.35)',
+    boxShadow: MARKER_SHADOW,
   })
   if (recommended) {
     el.textContent = String(stopIndex + 1)
@@ -342,7 +344,10 @@ export default function MapView({
     }
 
     if (geometry.length > 0) {
-      map.fitBounds(L.latLngBounds(geometry), { padding: [32, 32] })
+      map.fitBounds(L.latLngBounds(geometry), {
+        paddingTopLeft: [32, 32],
+        paddingBottomRight: [136, 32],
+      })
     }
   }, [planned])
 
