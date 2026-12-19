@@ -86,6 +86,20 @@ describe('tripCheck', () => {
     expect(direct.verdict).toBe('direct')
     expect(direct.finalArrivalSoc).toBeCloseTo(10, 6)
 
+    const drift = tripCheck({ distanceKm: 20.413, corridor: [], car, startSoc: 10 + r * 20.413 })
+    expect(drift.directArrivalSoc).toBeLessThan(10)
+    expect(drift.verdict).toBe('direct')
+
+    const legDrift = tripCheck({
+      distanceKm: 280,
+      corridor: [cs('edge', 20.413)],
+      car,
+      startSoc: 10 + r * 20.413,
+    })
+    expect(legDrift.verdict).toBe('stops')
+    expect(legDrift.stops[0].station.id).toBe('edge')
+    expect(legDrift.stops[0].arrivalSoc).toBeLessThan(10)
+
     const edgeProgress = (40 - 10) / r
     const withStop = tripCheck({
       distanceKm: 300,

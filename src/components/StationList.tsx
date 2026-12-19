@@ -1,4 +1,5 @@
 import { formatKm } from '../lib/format'
+import { CORRIDOR_KM } from '../lib/corridor'
 import type { TripCheckResult } from '../lib/battery'
 import type { PlannedTrip } from '../lib/types'
 
@@ -27,7 +28,7 @@ export default function StationList({
 
       {planned.corridor.length === 0 ? (
         <p className="mt-3 text-sm text-body">
-          Aucune borne à moins de 10 km de ce trajet.
+          Aucune borne à moins de {CORRIDOR_KM} km de ce trajet.
         </p>
       ) : (
         <ul className="mt-4 divide-y divide-rule overflow-hidden rounded-xl border border-rule">

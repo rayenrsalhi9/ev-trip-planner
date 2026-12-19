@@ -225,6 +225,7 @@ export default function MapView({
         '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,
     }).addTo(map)
+    L.control.scale().addTo(map)
 
     mapInstanceRef.current = map
     cityLayerRef.current = L.layerGroup().addTo(map)

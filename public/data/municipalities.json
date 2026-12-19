@@ -1030,7 +1030,7 @@
     },
     {
       "id": "KASSERINE::EZZOUHOUR  (KASSERINE)",
-      "name": "Ezzouhour  (Kasserine)",
+      "name": "Ezzouhour (Kasserine)",
       "nameAr": "الزهور",
       "governorate": "Kasserine",
       "governorateAr": "القصرين",
@@ -1371,7 +1371,7 @@
     {
       "id": "MANNOUBA::BORJ EL AMRI",
       "name": "Borj El Amri",
-      "nameAr": "برج العامري )",
+      "nameAr": "برج العامري",
       "governorate": "Mannouba",
       "governorateAr": "منوبة",
       "lat": 36.7189,
@@ -2580,7 +2580,7 @@
     },
     {
       "id": "TUNIS::EZZOUHOUR  (TUNIS)",
-      "name": "Ezzouhour  (Tunis)",
+      "name": "Ezzouhour (Tunis)",
       "nameAr": "الزهور",
       "governorate": "Tunis",
       "governorateAr": "تونس",
@@ -17453,7 +17453,7 @@
       "governorate": "Jendouba"
     },
     {
-      "name": "Chebika (Sidi Abdallah  Belhaj)",
+      "name": "Chebika (Sidi Abdallah Belhaj)",
       "nameAr": "الشبيكة (سيدي عبد الله بالحاج)",
       "postalCode": "3121",
       "lat": 35.5992,
@@ -18542,7 +18542,7 @@
       "governorate": "Kairouan"
     },
     {
-      "name": "Cherarda (Cite El  Mached)",
+      "name": "Cherarda (Cite El Mached)",
       "nameAr": "الشراردة (حي المشد)",
       "postalCode": "3116",
       "lat": 35.4333,
@@ -19613,12 +19613,12 @@
       "governorate": "Kasserine"
     },
     {
-      "name": "Ezzouhour  (Kasserine)",
+      "name": "Ezzouhour (Kasserine)",
       "nameAr": "الزهور (القصرين)",
       "postalCode": "1279",
       "lat": 35.1603,
       "lng": 8.815,
-      "delegation": "Ezzouhour  (Kasserine)",
+      "delegation": "Ezzouhour (Kasserine)",
       "governorate": "Kasserine"
     },
     {
@@ -32195,7 +32195,7 @@
       "governorate": "Nabeul"
     },
     {
-      "name": "Takelsa (Ghars  Mrad)",
+      "name": "Takelsa (Ghars Mrad)",
       "nameAr": "تاكلسة (غرس مراد)",
       "postalCode": "8031",
       "lat": 36.7833,
@@ -33815,7 +33815,7 @@
       "governorate": "Sfax"
     },
     {
-      "name": "Kerkenah (Mellita Ouled Bou  Ali)",
+      "name": "Kerkenah (Mellita Ouled Bou Ali)",
       "nameAr": "قرقنة (مليتة أولاد بوعلي)",
       "postalCode": "3070",
       "lat": 34.7264,
@@ -35435,7 +35435,7 @@
       "governorate": "Sidi Bouzid"
     },
     {
-      "name": "Ouled Haffouz (Hania  102)",
+      "name": "Ouled Haffouz (Hania 102)",
       "nameAr": "أولاد حفوز (الهانية 102)",
       "postalCode": "9180",
       "lat": 35.2256,
@@ -36857,7 +36857,7 @@
       "governorate": "Sidi Bouzid"
     },
     {
-      "name": "Souk Jedid (Ouled  Dhaher)",
+      "name": "Souk Jedid (Ouled Dhaher)",
       "nameAr": "السوق الجديد (أولاد ظاهر)",
       "postalCode": "9142",
       "lat": 34.9333,
@@ -38414,7 +38414,7 @@
       "governorate": "Siliana"
     },
     {
-      "name": "Siliana Sud (Ghars  Ezzriba)",
+      "name": "Siliana Sud (Ghars Ezzriba)",
       "nameAr": "سليانة الجنوبية (غرس الزريبة)",
       "postalCode": "6196",
       "lat": 36.0833,
@@ -39629,7 +39629,7 @@
       "governorate": "Sousse"
     },
     {
-      "name": "Kalaa El Kebira (Ahel  Jemiaa)",
+      "name": "Kalaa El Kebira (Ahel Jemiaa)",
       "nameAr": "القلعة الكبرى (أهل جميعة)",
       "postalCode": "4060",
       "lat": 35.8697,
@@ -43562,12 +43562,12 @@
       "governorate": "Tunis"
     },
     {
-      "name": "Ezzouhour  (Tunis) (Cite Des Officiers)",
+      "name": "Ezzouhour (Tunis) (Cite Des Officiers)",
       "nameAr": "الزهور (تونس) (حي الضباط)",
       "postalCode": "2052",
       "lat": 36.7833,
       "lng": 10.1333,
-      "delegation": "Ezzouhour  (Tunis)",
+      "delegation": "Ezzouhour (Tunis)",
       "governorate": "Tunis"
     },
     {
@@ -43589,12 +43589,12 @@
       "governorate": "Tunis"
     },
     {
-      "name": "Ezzouhour  (Tunis) (Cite Essaada)",
+      "name": "Ezzouhour (Tunis) (Cite Essaada)",
       "nameAr": "الزهور (تونس) (حي السعادة)",
       "postalCode": "2052",
       "lat": 36.7833,
       "lng": 10.1333,
-      "delegation": "Ezzouhour  (Tunis)",
+      "delegation": "Ezzouhour (Tunis)",
       "governorate": "Tunis"
     },
     {
@@ -43616,12 +43616,12 @@
       "governorate": "Tunis"
     },
     {
-      "name": "Ezzouhour  (Tunis) (Cite Essomrane)",
+      "name": "Ezzouhour (Tunis) (Cite Essomrane)",
       "nameAr": "الزهور (تونس) (حي السمران)",
       "postalCode": "2052",
       "lat": 36.7833,
       "lng": 10.1333,
-      "delegation": "Ezzouhour  (Tunis)",
+      "delegation": "Ezzouhour (Tunis)",
       "governorate": "Tunis"
     },
     {
@@ -43643,12 +43643,12 @@
       "governorate": "Tunis"
     },
     {
-      "name": "Ezzouhour  (Tunis) (Cite Ezzouhour)",
+      "name": "Ezzouhour (Tunis) (Cite Ezzouhour)",
       "nameAr": "الزهور (تونس) (حي الزهور)",
       "postalCode": "2052",
       "lat": 36.7833,
       "lng": 10.1333,
-      "delegation": "Ezzouhour  (Tunis)",
+      "delegation": "Ezzouhour (Tunis)",
       "governorate": "Tunis"
     },
     {
@@ -43670,12 +43670,12 @@
       "governorate": "Tunis"
     },
     {
-      "name": "Ezzouhour  (Tunis) (Ezzouhour 4)",
+      "name": "Ezzouhour (Tunis) (Ezzouhour 4)",
       "nameAr": "الزهور (تونس) (الزهور 4)",
       "postalCode": "2052",
       "lat": 36.7833,
       "lng": 10.1333,
-      "delegation": "Ezzouhour  (Tunis)",
+      "delegation": "Ezzouhour (Tunis)",
       "governorate": "Tunis"
     },
     {

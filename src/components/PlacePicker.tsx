@@ -129,7 +129,7 @@ export default function PlacePicker({ label, places, value, onChange }: PlacePic
           aria-label={label}
           ref={listRef}
           onMouseDown={(event) => event.preventDefault()}
-          className="absolute z-20 mt-1 max-h-[280px] w-full overflow-y-auto rounded-xl border border-rule bg-white py-1 shadow-lift"
+          className="absolute z-50 mt-1 max-h-[280px] w-full overflow-y-auto rounded-xl border border-rule bg-white py-1 shadow-lift"
         >
           {results.length === 0 && (
             <li className="px-3 py-2 text-sm text-body/70">Aucun lieu trouvé.</li>

@@ -67,11 +67,12 @@ const API_URL = 'https://tn-municipality-api.vercel.app/api/municipalities';
 export function titleCase(value: string): string {
   return value
     .toLowerCase()
-    .replace(/(^|[\s(])(\p{L})/gu, (_match, prefix: string, letter: string) => prefix + letter.toUpperCase());
+    .replace(/(^|[\s(])(\p{L})/gu, (_match, prefix: string, letter: string) => prefix + letter.toUpperCase())
+    .replace(/\s+/g, ' ');
 }
 
 function stripParenthetical(value: string): string {
-  return value.replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  return value.replace(/\([^)]*\)/g, '').replace(/[()]/g, '').replace(/\s+/g, ' ').trim();
 }
 
 function mean(values: number[]): number {
