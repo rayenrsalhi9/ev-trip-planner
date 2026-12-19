@@ -1,0 +1,1832 @@
+[
+  {
+    "id": "st-001",
+    "name": "Borne Ariana Ville 1",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (Ariana)",
+    "lat": 36.861327,
+    "lng": 10.19168,
+    "powerKw": 50
+  },
+  {
+    "id": "st-002",
+    "name": "Borne Ariana Ville 2",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (Cite Du Soleil)",
+    "lat": 36.868333,
+    "lng": 10.178333,
+    "powerKw": 22
+  },
+  {
+    "id": "st-003",
+    "name": "Borne Ariana Ville 3",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (Borj El Baccouche)",
+    "lat": 36.87,
+    "lng": 10.21,
+    "powerKw": 50
+  },
+  {
+    "id": "st-004",
+    "name": "Borne Ariana Ville 4",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (Cite Ennasr 1)",
+    "lat": 36.864801,
+    "lng": 10.1649,
+    "powerKw": 50
+  },
+  {
+    "id": "st-005",
+    "name": "Borne Ariana Ville 5",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (El Menzah 6)",
+    "lat": 36.856086,
+    "lng": 10.172297,
+    "powerKw": 50
+  },
+  {
+    "id": "st-006",
+    "name": "Borne Ariana Ville 6",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (Residence Ennour (Ariana))",
+    "lat": 36.864,
+    "lng": 10.192,
+    "powerKw": 50
+  },
+  {
+    "id": "st-007",
+    "name": "Borne Ariana Ville 7",
+    "governorate": "Ariana",
+    "delegation": "Ariana Ville",
+    "locality": "Ariana Ville (Cite Mehrzia 1)",
+    "lat": 36.873,
+    "lng": 10.193,
+    "powerKw": 22
+  },
+  {
+    "id": "st-008",
+    "name": "Borne La Soukra 1",
+    "governorate": "Ariana",
+    "delegation": "La Soukra",
+    "locality": "La Soukra (Cite Ennouzha 3)",
+    "lat": 36.881,
+    "lng": 10.244,
+    "powerKw": 150
+  },
+  {
+    "id": "st-009",
+    "name": "Borne Sidi Thabet 1",
+    "governorate": "Ariana",
+    "delegation": "Sidi Thabet",
+    "locality": "Sidi Thabet (Cite 18 Janvier)",
+    "lat": 36.927,
+    "lng": 10.051,
+    "powerKw": 50
+  },
+  {
+    "id": "st-010",
+    "name": "Borne Kalaat Landlous 1",
+    "governorate": "Ariana",
+    "delegation": "Kalaat Landlous",
+    "locality": "Kalaat Landlous (Cite Bir El Araies)",
+    "lat": 37.060278,
+    "lng": 10.115278,
+    "powerKw": 150
+  },
+  {
+    "id": "st-011",
+    "name": "Borne La Soukra 2",
+    "governorate": "Ariana",
+    "delegation": "La Soukra",
+    "locality": "La Soukra (Cite Ezzitoun 1)",
+    "lat": 36.885212,
+    "lng": 10.245301,
+    "powerKw": 22
+  },
+  {
+    "id": "st-012",
+    "name": "Borne La Soukra 3",
+    "governorate": "Ariana",
+    "delegation": "La Soukra",
+    "locality": "La Soukra (Residence Meriem)",
+    "lat": 36.8805,
+    "lng": 10.25,
+    "powerKw": 50
+  },
+  {
+    "id": "st-013",
+    "name": "Borne Beja Nord 1",
+    "governorate": "Beja",
+    "delegation": "Beja Nord",
+    "locality": "Beja Nord (Cite El Khadhra Superieur)",
+    "lat": 36.7256,
+    "lng": 9.1817,
+    "powerKw": 50
+  },
+  {
+    "id": "st-014",
+    "name": "Borne Beja Nord 2",
+    "governorate": "Beja",
+    "delegation": "Beja Nord",
+    "locality": "Beja Nord (Cite El Habibia)",
+    "lat": 36.7256,
+    "lng": 9.1817,
+    "powerKw": 50
+  },
+  {
+    "id": "st-015",
+    "name": "Borne Beja Nord 3",
+    "governorate": "Beja",
+    "delegation": "Beja Nord",
+    "locality": "Beja Nord (Cite Du Gouvernorat)",
+    "lat": 36.7256,
+    "lng": 9.1817,
+    "powerKw": 22
+  },
+  {
+    "id": "st-016",
+    "name": "Borne Mejez El Bab 1",
+    "governorate": "Beja",
+    "delegation": "Mejez El Bab",
+    "locality": "Mejez El Bab (Cite Jallazia)",
+    "lat": 36.6492,
+    "lng": 9.6108,
+    "powerKw": 50
+  },
+  {
+    "id": "st-017",
+    "name": "Borne Goubellat 1",
+    "governorate": "Beja",
+    "delegation": "Goubellat",
+    "locality": "Goubellat (Cite Des Fonctionnaires)",
+    "lat": 36.5786,
+    "lng": 9.5161,
+    "powerKw": 22
+  },
+  {
+    "id": "st-018",
+    "name": "Borne Ben Arous 1",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous Sud)",
+    "lat": 36.745,
+    "lng": 10.225,
+    "powerKw": 50
+  },
+  {
+    "id": "st-019",
+    "name": "Borne Ben Arous 2",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous)",
+    "lat": 36.7539,
+    "lng": 10.2276,
+    "powerKw": 150
+  },
+  {
+    "id": "st-020",
+    "name": "Borne Ben Arous 3",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous Sud)",
+    "lat": 36.745,
+    "lng": 10.225,
+    "powerKw": 50
+  },
+  {
+    "id": "st-021",
+    "name": "Borne Ben Arous 4",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous)",
+    "lat": 36.7539,
+    "lng": 10.2276,
+    "powerKw": 50
+  },
+  {
+    "id": "st-022",
+    "name": "Borne Ben Arous 5",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous Sud)",
+    "lat": 36.745,
+    "lng": 10.225,
+    "powerKw": 22
+  },
+  {
+    "id": "st-023",
+    "name": "Borne Ben Arous 6",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous Sud)",
+    "lat": 36.745,
+    "lng": 10.225,
+    "powerKw": 50
+  },
+  {
+    "id": "st-024",
+    "name": "Borne Ben Arous 7",
+    "governorate": "Ben Arous",
+    "delegation": "Ben Arous",
+    "locality": "Ben Arous (Ben Arous Sud)",
+    "lat": 36.745,
+    "lng": 10.225,
+    "powerKw": 22
+  },
+  {
+    "id": "st-025",
+    "name": "Borne El Mourouj 1",
+    "governorate": "Ben Arous",
+    "delegation": "El Mourouj",
+    "locality": "El Mourouj (Residence De L'horizon)",
+    "lat": 36.714,
+    "lng": 10.155,
+    "powerKw": 50
+  },
+  {
+    "id": "st-026",
+    "name": "Borne Bou Mhel El Bassatine 1",
+    "governorate": "Ben Arous",
+    "delegation": "Bou Mhel El Bassatine",
+    "locality": "Bou Mhel El Bassatine (Cite El Kenani)",
+    "lat": 36.738,
+    "lng": 10.251,
+    "powerKw": 50
+  },
+  {
+    "id": "st-027",
+    "name": "Borne El Mourouj 2",
+    "governorate": "Ben Arous",
+    "delegation": "El Mourouj",
+    "locality": "El Mourouj (Residence Jinene El Mourouj)",
+    "lat": 36.696,
+    "lng": 10.119,
+    "powerKw": 22
+  },
+  {
+    "id": "st-028",
+    "name": "Borne Rades 1",
+    "governorate": "Ben Arous",
+    "delegation": "Rades",
+    "locality": "Rades (Cite Taieb Mhiri 2)",
+    "lat": 36.783,
+    "lng": 10.27,
+    "powerKw": 150
+  },
+  {
+    "id": "st-029",
+    "name": "Borne El Mourouj 3",
+    "governorate": "Ben Arous",
+    "delegation": "El Mourouj",
+    "locality": "El Mourouj (Cite Alyssa 2)",
+    "lat": 36.7388,
+    "lng": 10.2022,
+    "powerKw": 150
+  },
+  {
+    "id": "st-030",
+    "name": "Borne Bizerte Nord 1",
+    "governorate": "Bizerte",
+    "delegation": "Bizerte Nord",
+    "locality": "Bizerte Nord (Bizerte)",
+    "lat": 37.2744,
+    "lng": 9.8739,
+    "powerKw": 50
+  },
+  {
+    "id": "st-031",
+    "name": "Borne Bizerte Nord 2",
+    "governorate": "Bizerte",
+    "delegation": "Bizerte Nord",
+    "locality": "Bizerte Nord (Cite Erriadh)",
+    "lat": 37.273,
+    "lng": 9.868,
+    "powerKw": 50
+  },
+  {
+    "id": "st-032",
+    "name": "Borne Bizerte Nord 3",
+    "governorate": "Bizerte",
+    "delegation": "Bizerte Nord",
+    "locality": "Bizerte Nord (Fejjet Errih)",
+    "lat": 37.2858,
+    "lng": 9.7502,
+    "powerKw": 22
+  },
+  {
+    "id": "st-033",
+    "name": "Borne Bizerte Nord 4",
+    "governorate": "Bizerte",
+    "delegation": "Bizerte Nord",
+    "locality": "Bizerte Nord (Cite Rafaha 2)",
+    "lat": 37.2795,
+    "lng": 9.868,
+    "powerKw": 150
+  },
+  {
+    "id": "st-034",
+    "name": "Borne Utique 1",
+    "governorate": "Bizerte",
+    "delegation": "Utique",
+    "locality": "Utique (Cite Bourguiba)",
+    "lat": 37.0537,
+    "lng": 10.0589,
+    "powerKw": 22
+  },
+  {
+    "id": "st-035",
+    "name": "Borne Jarzouna 1",
+    "governorate": "Bizerte",
+    "delegation": "Jarzouna",
+    "locality": "Jarzouna (Cite Ennacim)",
+    "lat": 37.2549,
+    "lng": 9.8662,
+    "powerKw": 22
+  },
+  {
+    "id": "st-036",
+    "name": "Borne Mateur 1",
+    "governorate": "Bizerte",
+    "delegation": "Mateur",
+    "locality": "Mateur (Mateur)",
+    "lat": 37.04,
+    "lng": 9.6667,
+    "powerKw": 150
+  },
+  {
+    "id": "st-037",
+    "name": "Borne Joumine 1",
+    "governorate": "Bizerte",
+    "delegation": "Joumine",
+    "locality": "Joumine (Sayah)",
+    "lat": 36.9003,
+    "lng": 9.4158,
+    "powerKw": 50
+  },
+  {
+    "id": "st-038",
+    "name": "Borne Gabes Sud 1",
+    "governorate": "Gabes",
+    "delegation": "Gabes Sud",
+    "locality": "Gabes Sud (Cite El Amel 3)",
+    "lat": 33.855,
+    "lng": 10.085,
+    "powerKw": 150
+  },
+  {
+    "id": "st-039",
+    "name": "Borne Gabes Sud 2",
+    "governorate": "Gabes",
+    "delegation": "Gabes Sud",
+    "locality": "Gabes Sud (Cite Sprols)",
+    "lat": 33.8,
+    "lng": 10.05,
+    "powerKw": 22
+  },
+  {
+    "id": "st-040",
+    "name": "Borne Gabes Sud 3",
+    "governorate": "Gabes",
+    "delegation": "Gabes Sud",
+    "locality": "Gabes Sud (Cite El Yasmine)",
+    "lat": 33.8305,
+    "lng": 10.0702,
+    "powerKw": 50
+  },
+  {
+    "id": "st-041",
+    "name": "Borne Gabes Medina 1",
+    "governorate": "Gabes",
+    "delegation": "Gabes Medina",
+    "locality": "Gabes Medina (Cite 26-26)",
+    "lat": 33.91,
+    "lng": 10.115,
+    "powerKw": 50
+  },
+  {
+    "id": "st-042",
+    "name": "Borne Nouvelle Matmata 1",
+    "governorate": "Gabes",
+    "delegation": "Nouvelle Matmata",
+    "locality": "Nouvelle Matmata (Cite Guedouala)",
+    "lat": 33.542,
+    "lng": 10,
+    "powerKw": 150
+  },
+  {
+    "id": "st-043",
+    "name": "Borne Nouvelle Matmata 2",
+    "governorate": "Gabes",
+    "delegation": "Nouvelle Matmata",
+    "locality": "Nouvelle Matmata (Dhokara)",
+    "lat": 33.55,
+    "lng": 10.01,
+    "powerKw": 50
+  },
+  {
+    "id": "st-044",
+    "name": "Borne Gafsa Sud 1",
+    "governorate": "Gafsa",
+    "delegation": "Gafsa Sud",
+    "locality": "Gafsa Sud (Cite Bayech)",
+    "lat": 34.415,
+    "lng": 8.78,
+    "powerKw": 22
+  },
+  {
+    "id": "st-045",
+    "name": "Borne Gafsa Sud 2",
+    "governorate": "Gafsa",
+    "delegation": "Gafsa Sud",
+    "locality": "Gafsa Sud (Cite El Moula)",
+    "lat": 34.414,
+    "lng": 8.77,
+    "powerKw": 50
+  },
+  {
+    "id": "st-046",
+    "name": "Borne Gafsa Sud 3",
+    "governorate": "Gafsa",
+    "delegation": "Gafsa Sud",
+    "locality": "Gafsa Sud (Cite Bayech)",
+    "lat": 34.415,
+    "lng": 8.78,
+    "powerKw": 50
+  },
+  {
+    "id": "st-047",
+    "name": "Borne Redeyef 1",
+    "governorate": "Gafsa",
+    "delegation": "Redeyef",
+    "locality": "Redeyef (Cite Ettahrir)",
+    "lat": 34.38,
+    "lng": 8.15,
+    "powerKw": 22
+  },
+  {
+    "id": "st-048",
+    "name": "Borne Belkhir 1",
+    "governorate": "Gafsa",
+    "delegation": "Belkhir",
+    "locality": "Belkhir (El Ayaicha)",
+    "lat": 34.38,
+    "lng": 8.95,
+    "powerKw": 50
+  },
+  {
+    "id": "st-049",
+    "name": "Borne El Ksar 1",
+    "governorate": "Gafsa",
+    "delegation": "El Ksar",
+    "locality": "El Ksar (Cite Ben Slimene)",
+    "lat": 34.415,
+    "lng": 8.765,
+    "powerKw": 22
+  },
+  {
+    "id": "st-050",
+    "name": "Borne Jendouba 1",
+    "governorate": "Jendouba",
+    "delegation": "Jendouba",
+    "locality": "Jendouba (Mitil)",
+    "lat": 36.501,
+    "lng": 8.788,
+    "powerKw": 50
+  },
+  {
+    "id": "st-051",
+    "name": "Borne Jendouba 2",
+    "governorate": "Jendouba",
+    "delegation": "Jendouba",
+    "locality": "Jendouba (Cite Administrative)",
+    "lat": 36.5,
+    "lng": 8.779,
+    "powerKw": 22
+  },
+  {
+    "id": "st-052",
+    "name": "Borne Jendouba 3",
+    "governorate": "Jendouba",
+    "delegation": "Jendouba",
+    "locality": "Jendouba (Cite Cnrps)",
+    "lat": 36.5005,
+    "lng": 8.7825,
+    "powerKw": 150
+  },
+  {
+    "id": "st-053",
+    "name": "Borne Tabarka 1",
+    "governorate": "Jendouba",
+    "delegation": "Tabarka",
+    "locality": "Tabarka (El Khedhairia)",
+    "lat": 36.92,
+    "lng": 8.72,
+    "powerKw": 50
+  },
+  {
+    "id": "st-054",
+    "name": "Borne Ain Draham 1",
+    "governorate": "Jendouba",
+    "delegation": "Ain Draham",
+    "locality": "Ain Draham (Tebainia)",
+    "lat": 36.795,
+    "lng": 8.665,
+    "powerKw": 150
+  },
+  {
+    "id": "st-055",
+    "name": "Borne Kairouan Nord 1",
+    "governorate": "Kairouan",
+    "delegation": "Kairouan Nord",
+    "locality": "Kairouan Nord (Cite Sahbi 4)",
+    "lat": 35.6772,
+    "lng": 10.098,
+    "powerKw": 50
+  },
+  {
+    "id": "st-056",
+    "name": "Borne Kairouan Nord 2",
+    "governorate": "Kairouan",
+    "delegation": "Kairouan Nord",
+    "locality": "Kairouan Nord (Sidi Dhameni)",
+    "lat": 35.6772,
+    "lng": 10.098,
+    "powerKw": 50
+  },
+  {
+    "id": "st-057",
+    "name": "Borne Kairouan Nord 3",
+    "governorate": "Kairouan",
+    "delegation": "Kairouan Nord",
+    "locality": "Kairouan Nord (Cite Ichbilia)",
+    "lat": 35.6772,
+    "lng": 10.098,
+    "powerKw": 50
+  },
+  {
+    "id": "st-058",
+    "name": "Borne Kairouan Nord 4",
+    "governorate": "Kairouan",
+    "delegation": "Kairouan Nord",
+    "locality": "Kairouan Nord (Cite El Baloui 2)",
+    "lat": 35.6772,
+    "lng": 10.098,
+    "powerKw": 22
+  },
+  {
+    "id": "st-059",
+    "name": "Borne Sbikha 1",
+    "governorate": "Kairouan",
+    "delegation": "Sbikha",
+    "locality": "Sbikha (Sidi Messaoud)",
+    "lat": 35.9,
+    "lng": 9.9333,
+    "powerKw": 150
+  },
+  {
+    "id": "st-060",
+    "name": "Borne Hajeb El Ayoun 1",
+    "governorate": "Kairouan",
+    "delegation": "Hajeb El Ayoun",
+    "locality": "Hajeb El Ayoun (Cite Ennouhoudh)",
+    "lat": 35.4019,
+    "lng": 9.5125,
+    "powerKw": 150
+  },
+  {
+    "id": "st-061",
+    "name": "Borne Bou Hajla 1",
+    "governorate": "Kairouan",
+    "delegation": "Bou Hajla",
+    "locality": "Bou Hajla (Cite Nouvelle)",
+    "lat": 35.2669,
+    "lng": 9.9072,
+    "powerKw": 22
+  },
+  {
+    "id": "st-062",
+    "name": "Borne Nasrallah 1",
+    "governorate": "Kairouan",
+    "delegation": "Nasrallah",
+    "locality": "Nasrallah (El Kabbara)",
+    "lat": 35.0139,
+    "lng": 9.6014,
+    "powerKw": 150
+  },
+  {
+    "id": "st-063",
+    "name": "Borne Kasserine Nord 1",
+    "governorate": "Kasserine",
+    "delegation": "Kasserine Nord",
+    "locality": "Kasserine Nord (Kasserine Nour)",
+    "lat": 35.1711,
+    "lng": 8.8325,
+    "powerKw": 22
+  },
+  {
+    "id": "st-064",
+    "name": "Borne Kasserine Nord 2",
+    "governorate": "Kasserine",
+    "delegation": "Kasserine Nord",
+    "locality": "Kasserine Nord (Cite Ouvriere)",
+    "lat": 35.1711,
+    "lng": 8.8325,
+    "powerKw": 22
+  },
+  {
+    "id": "st-065",
+    "name": "Borne Mejel Bel Abbes 1",
+    "governorate": "Kasserine",
+    "delegation": "Mejel Bel Abbes",
+    "locality": "Mejel Bel Abbes (Cite El Guerayria)",
+    "lat": 34.8633,
+    "lng": 8.8458,
+    "powerKw": 22
+  },
+  {
+    "id": "st-066",
+    "name": "Borne Mejel Bel Abbes 2",
+    "governorate": "Kasserine",
+    "delegation": "Mejel Bel Abbes",
+    "locality": "Mejel Bel Abbes (Ouled Marzoug)",
+    "lat": 34.8633,
+    "lng": 8.8458,
+    "powerKw": 150
+  },
+  {
+    "id": "st-067",
+    "name": "Borne Kebili Sud 1",
+    "governorate": "Kebili",
+    "delegation": "Kebili Sud",
+    "locality": "Kebili Sud (Jersine)",
+    "lat": 33.7031,
+    "lng": 8.9692,
+    "powerKw": 50
+  },
+  {
+    "id": "st-068",
+    "name": "Borne Kebili Sud 2",
+    "governorate": "Kebili",
+    "delegation": "Kebili Sud",
+    "locality": "Kebili Sud (Janaoura)",
+    "lat": 33.7031,
+    "lng": 8.9692,
+    "powerKw": 22
+  },
+  {
+    "id": "st-069",
+    "name": "Borne Souk El Ahad 1",
+    "governorate": "Kebili",
+    "delegation": "Souk El Ahad",
+    "locality": "Souk El Ahad (Fatnassa)",
+    "lat": 33.7031,
+    "lng": 8.8711,
+    "powerKw": 22
+  },
+  {
+    "id": "st-070",
+    "name": "Borne Le Kef Est 1",
+    "governorate": "Kef",
+    "delegation": "Le Kef Est",
+    "locality": "Le Kef Est (Cite De La Gare)",
+    "lat": 36.1817,
+    "lng": 8.71,
+    "powerKw": 22
+  },
+  {
+    "id": "st-071",
+    "name": "Borne Le Kef Est 2",
+    "governorate": "Kef",
+    "delegation": "Le Kef Est",
+    "locality": "Le Kef Est (Oued Tessa)",
+    "lat": 36.1817,
+    "lng": 8.71,
+    "powerKw": 150
+  },
+  {
+    "id": "st-072",
+    "name": "Borne El Ksour 1",
+    "governorate": "Kef",
+    "delegation": "El Ksour",
+    "locality": "El Ksour (El Hmarna)",
+    "lat": 35.795,
+    "lng": 9.0786,
+    "powerKw": 50
+  },
+  {
+    "id": "st-073",
+    "name": "Borne Jerissa 1",
+    "governorate": "Kef",
+    "delegation": "Jerissa",
+    "locality": "Jerissa (Cite Des Instituteurs)",
+    "lat": 35.85,
+    "lng": 8.6333,
+    "powerKw": 22
+  },
+  {
+    "id": "st-074",
+    "name": "Borne Mahdia 1",
+    "governorate": "Mahdia",
+    "delegation": "Mahdia",
+    "locality": "Mahdia (Cite Essalem)",
+    "lat": 35.5044,
+    "lng": 11.0567,
+    "powerKw": 50
+  },
+  {
+    "id": "st-075",
+    "name": "Borne Mahdia 2",
+    "governorate": "Mahdia",
+    "delegation": "Mahdia",
+    "locality": "Mahdia (Cite Taher Sfar)",
+    "lat": 35.5044,
+    "lng": 11.0567,
+    "powerKw": 50
+  },
+  {
+    "id": "st-076",
+    "name": "Borne Mahdia 3",
+    "governorate": "Mahdia",
+    "delegation": "Mahdia",
+    "locality": "Mahdia (Cite Essaada)",
+    "lat": 35.5044,
+    "lng": 11.0567,
+    "powerKw": 22
+  },
+  {
+    "id": "st-077",
+    "name": "Borne El Jem 1",
+    "governorate": "Mahdia",
+    "delegation": "El Jem",
+    "locality": "El Jem (Cite Ibn Sina)",
+    "lat": 35.2972,
+    "lng": 10.7119,
+    "powerKw": 22
+  },
+  {
+    "id": "st-078",
+    "name": "Borne Hbira 1",
+    "governorate": "Mahdia",
+    "delegation": "Hbira",
+    "locality": "Hbira (Agba)",
+    "lat": 35.1667,
+    "lng": 10.4,
+    "powerKw": 50
+  },
+  {
+    "id": "st-079",
+    "name": "Borne Ksour Essaf 1",
+    "governorate": "Mahdia",
+    "delegation": "Ksour Essaf",
+    "locality": "Ksour Essaf (El Ghedhabna)",
+    "lat": 35.435,
+    "lng": 10.9883,
+    "powerKw": 22
+  },
+  {
+    "id": "st-080",
+    "name": "Borne Mannouba 1",
+    "governorate": "Mannouba",
+    "delegation": "Mannouba",
+    "locality": "Mannouba (La Mannouba)",
+    "lat": 36.8097,
+    "lng": 10.0928,
+    "powerKw": 22
+  },
+  {
+    "id": "st-081",
+    "name": "Borne Mannouba 2",
+    "governorate": "Mannouba",
+    "delegation": "Mannouba",
+    "locality": "Mannouba (La Mannouba)",
+    "lat": 36.8097,
+    "lng": 10.0928,
+    "powerKw": 50
+  },
+  {
+    "id": "st-082",
+    "name": "Borne Mannouba 3",
+    "governorate": "Mannouba",
+    "delegation": "Mannouba",
+    "locality": "Mannouba (Denden)",
+    "lat": 36.8097,
+    "lng": 10.0928,
+    "powerKw": 50
+  },
+  {
+    "id": "st-083",
+    "name": "Borne Mannouba 4",
+    "governorate": "Mannouba",
+    "delegation": "Mannouba",
+    "locality": "Mannouba (La Mannouba)",
+    "lat": 36.8097,
+    "lng": 10.0928,
+    "powerKw": 150
+  },
+  {
+    "id": "st-084",
+    "name": "Borne Tebourba 1",
+    "governorate": "Mannouba",
+    "delegation": "Tebourba",
+    "locality": "Tebourba (Cite El Argoub)",
+    "lat": 36.8319,
+    "lng": 9.8375,
+    "powerKw": 150
+  },
+  {
+    "id": "st-085",
+    "name": "Borne Tebourba 2",
+    "governorate": "Mannouba",
+    "delegation": "Tebourba",
+    "locality": "Tebourba (Cite Populaire)",
+    "lat": 36.8319,
+    "lng": 9.8375,
+    "powerKw": 150
+  },
+  {
+    "id": "st-086",
+    "name": "Borne Tebourba 3",
+    "governorate": "Mannouba",
+    "delegation": "Tebourba",
+    "locality": "Tebourba (Cite Erraja)",
+    "lat": 36.8319,
+    "lng": 9.8375,
+    "powerKw": 150
+  },
+  {
+    "id": "st-087",
+    "name": "Borne Mornaguia 1",
+    "governorate": "Mannouba",
+    "delegation": "Mornaguia",
+    "locality": "Mornaguia (Cite De La Rtt 3)",
+    "lat": 36.7833,
+    "lng": 9.95,
+    "powerKw": 22
+  },
+  {
+    "id": "st-088",
+    "name": "Borne Medenine Sud 1",
+    "governorate": "Medenine",
+    "delegation": "Medenine Sud",
+    "locality": "Medenine Sud (Cite Des Abricots)",
+    "lat": 33.3556,
+    "lng": 10.4925,
+    "powerKw": 50
+  },
+  {
+    "id": "st-089",
+    "name": "Borne Medenine Sud 2",
+    "governorate": "Medenine",
+    "delegation": "Medenine Sud",
+    "locality": "Medenine Sud (Oued Esseder)",
+    "lat": 33.3556,
+    "lng": 10.4925,
+    "powerKw": 22
+  },
+  {
+    "id": "st-090",
+    "name": "Borne Medenine Sud 3",
+    "governorate": "Medenine",
+    "delegation": "Medenine Sud",
+    "locality": "Medenine Sud (Medenine Perseverance)",
+    "lat": 33.3556,
+    "lng": 10.4925,
+    "powerKw": 22
+  },
+  {
+    "id": "st-091",
+    "name": "Borne Ben Guerdane 1",
+    "governorate": "Medenine",
+    "delegation": "Ben Guerdane",
+    "locality": "Ben Guerdane (Ras Jedir)",
+    "lat": 33.1333,
+    "lng": 11.5333,
+    "powerKw": 22
+  },
+  {
+    "id": "st-092",
+    "name": "Borne Zarzis 1",
+    "governorate": "Medenine",
+    "delegation": "Zarzis",
+    "locality": "Zarzis (Cite Populaire)",
+    "lat": 33.5028,
+    "lng": 11.1122,
+    "powerKw": 22
+  },
+  {
+    "id": "st-093",
+    "name": "Borne Houmet Essouk 1",
+    "governorate": "Medenine",
+    "delegation": "Houmet Essouk",
+    "locality": "Houmet Essouk (Cite Bou Okkazine)",
+    "lat": 33.8814,
+    "lng": 10.85,
+    "powerKw": 50
+  },
+  {
+    "id": "st-094",
+    "name": "Borne Monastir 1",
+    "governorate": "Monastir",
+    "delegation": "Monastir",
+    "locality": "Monastir (Zone Hoteliere)",
+    "lat": 35.7644,
+    "lng": 10.8,
+    "powerKw": 22
+  },
+  {
+    "id": "st-095",
+    "name": "Borne Monastir 2",
+    "governorate": "Monastir",
+    "delegation": "Monastir",
+    "locality": "Monastir (Monastir Aeroport)",
+    "lat": 35.7581,
+    "lng": 10.7547,
+    "powerKw": 50
+  },
+  {
+    "id": "st-096",
+    "name": "Borne Monastir 3",
+    "governorate": "Monastir",
+    "delegation": "Monastir",
+    "locality": "Monastir (Zone Hoteliere)",
+    "lat": 35.7644,
+    "lng": 10.8,
+    "powerKw": 50
+  },
+  {
+    "id": "st-097",
+    "name": "Borne Monastir 4",
+    "governorate": "Monastir",
+    "delegation": "Monastir",
+    "locality": "Monastir (Cite Sidi Nasser)",
+    "lat": 35.7644,
+    "lng": 10.8,
+    "powerKw": 150
+  },
+  {
+    "id": "st-098",
+    "name": "Borne Ksar Helal 1",
+    "governorate": "Monastir",
+    "delegation": "Ksar Helal",
+    "locality": "Ksar Helal (Ksar Helal Riadh)",
+    "lat": 35.6439,
+    "lng": 10.8906,
+    "powerKw": 150
+  },
+  {
+    "id": "st-099",
+    "name": "Borne Bekalta 1",
+    "governorate": "Monastir",
+    "delegation": "Bekalta",
+    "locality": "Bekalta (Cite El Bassatine)",
+    "lat": 35.6167,
+    "lng": 11.0333,
+    "powerKw": 50
+  },
+  {
+    "id": "st-100",
+    "name": "Borne Jemmal 1",
+    "governorate": "Monastir",
+    "delegation": "Jemmal",
+    "locality": "Jemmal (Cite El Bassatine1)",
+    "lat": 35.6,
+    "lng": 10.75,
+    "powerKw": 50
+  },
+  {
+    "id": "st-101",
+    "name": "Borne Jemmal 2",
+    "governorate": "Monastir",
+    "delegation": "Jemmal",
+    "locality": "Jemmal (Cite Jaouhara)",
+    "lat": 35.6,
+    "lng": 10.75,
+    "powerKw": 50
+  },
+  {
+    "id": "st-102",
+    "name": "Borne Nabeul 1",
+    "governorate": "Nabeul",
+    "delegation": "Nabeul",
+    "locality": "Nabeul (Residence Denene)",
+    "lat": 36.4561,
+    "lng": 10.7358,
+    "powerKw": 22
+  },
+  {
+    "id": "st-103",
+    "name": "Borne Nabeul 2",
+    "governorate": "Nabeul",
+    "delegation": "Nabeul",
+    "locality": "Nabeul (Cite Jasmins Simpar)",
+    "lat": 36.4561,
+    "lng": 10.7358,
+    "powerKw": 50
+  },
+  {
+    "id": "st-104",
+    "name": "Borne Nabeul 3",
+    "governorate": "Nabeul",
+    "delegation": "Nabeul",
+    "locality": "Nabeul (Cite Ennacim)",
+    "lat": 36.4561,
+    "lng": 10.7358,
+    "powerKw": 150
+  },
+  {
+    "id": "st-105",
+    "name": "Borne Nabeul 4",
+    "governorate": "Nabeul",
+    "delegation": "Nabeul",
+    "locality": "Nabeul (Henchir El Haouaria)",
+    "lat": 36.4561,
+    "lng": 10.7358,
+    "powerKw": 50
+  },
+  {
+    "id": "st-106",
+    "name": "Borne Nabeul 5",
+    "governorate": "Nabeul",
+    "delegation": "Nabeul",
+    "locality": "Nabeul (Mimosas Villas Et Bungalows)",
+    "lat": 36.4561,
+    "lng": 10.7358,
+    "powerKw": 50
+  },
+  {
+    "id": "st-107",
+    "name": "Borne Nabeul 6",
+    "governorate": "Nabeul",
+    "delegation": "Nabeul",
+    "locality": "Nabeul (Nabeul)",
+    "lat": 36.4561,
+    "lng": 10.7358,
+    "powerKw": 150
+  },
+  {
+    "id": "st-108",
+    "name": "Borne Beni Khalled 1",
+    "governorate": "Nabeul",
+    "delegation": "Beni Khalled",
+    "locality": "Beni Khalled (Cite Daghrour)",
+    "lat": 36.65,
+    "lng": 10.5833,
+    "powerKw": 50
+  },
+  {
+    "id": "st-109",
+    "name": "Borne Hammamet 1",
+    "governorate": "Nabeul",
+    "delegation": "Hammamet",
+    "locality": "Hammamet (Barraket Essahel)",
+    "lat": 36.4,
+    "lng": 10.6167,
+    "powerKw": 50
+  },
+  {
+    "id": "st-110",
+    "name": "Borne Beni Khiar 1",
+    "governorate": "Nabeul",
+    "delegation": "Beni Khiar",
+    "locality": "Beni Khiar (Ghardaya)",
+    "lat": 36.45,
+    "lng": 10.7833,
+    "powerKw": 22
+  },
+  {
+    "id": "st-111",
+    "name": "Borne Korba 1",
+    "governorate": "Nabeul",
+    "delegation": "Korba",
+    "locality": "Korba (Cite Jamaa Errahma)",
+    "lat": 36.5667,
+    "lng": 10.8667,
+    "powerKw": 50
+  },
+  {
+    "id": "st-112",
+    "name": "Borne Sfax Ville 1",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Cite El Amel)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 150
+  },
+  {
+    "id": "st-113",
+    "name": "Borne Sfax Ville 2",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Cite El Amel)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 50
+  },
+  {
+    "id": "st-114",
+    "name": "Borne Sfax Ville 3",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Sfax)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 22
+  },
+  {
+    "id": "st-115",
+    "name": "Borne Sfax Ville 4",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Hai El Khiri)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 150
+  },
+  {
+    "id": "st-116",
+    "name": "Borne Sfax Ville 5",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Cite Joua)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 150
+  },
+  {
+    "id": "st-117",
+    "name": "Borne Sfax Ville 6",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Rouadhi)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 50
+  },
+  {
+    "id": "st-118",
+    "name": "Borne Sfax Ville 7",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Merkez Bermaki)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 150
+  },
+  {
+    "id": "st-119",
+    "name": "Borne Sfax Ville 8",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Hai El Khiri)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 50
+  },
+  {
+    "id": "st-120",
+    "name": "Borne Sfax Ville 9",
+    "governorate": "Sfax",
+    "delegation": "Sfax Ville",
+    "locality": "Sfax Ville (Sidi Jilani)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 50
+  },
+  {
+    "id": "st-121",
+    "name": "Borne Bir Ali Ben Khelifa 1",
+    "governorate": "Sfax",
+    "delegation": "Bir Ali Ben Khelifa",
+    "locality": "Bir Ali Ben Khelifa (El Aouyed)",
+    "lat": 34.7167,
+    "lng": 10.1667,
+    "powerKw": 50
+  },
+  {
+    "id": "st-122",
+    "name": "Borne Sfax Sud 1",
+    "governorate": "Sfax",
+    "delegation": "Sfax Sud",
+    "locality": "Sfax Sud (Merkez Sahnoun)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 22
+  },
+  {
+    "id": "st-123",
+    "name": "Borne Sfax Est 1",
+    "governorate": "Sfax",
+    "delegation": "Sfax Est",
+    "locality": "Sfax Est (Cite Jaouhara)",
+    "lat": 34.7406,
+    "lng": 10.76,
+    "powerKw": 150
+  },
+  {
+    "id": "st-124",
+    "name": "Borne Ghraiba 1",
+    "governorate": "Sfax",
+    "delegation": "Ghraiba",
+    "locality": "Ghraiba (Rabta)",
+    "lat": 34.5667,
+    "lng": 10.2167,
+    "powerKw": 150
+  },
+  {
+    "id": "st-125",
+    "name": "Borne Kerkenah 1",
+    "governorate": "Sfax",
+    "delegation": "Kerkenah",
+    "locality": "Kerkenah (Ouled Bou Ali)",
+    "lat": 34.7264,
+    "lng": 11.1514,
+    "powerKw": 150
+  },
+  {
+    "id": "st-126",
+    "name": "Borne Menzel Chaker 1",
+    "governorate": "Sfax",
+    "delegation": "Menzel Chaker",
+    "locality": "Menzel Chaker (Haj Kacem 1)",
+    "lat": 34.8833,
+    "lng": 10.4,
+    "powerKw": 150
+  },
+  {
+    "id": "st-127",
+    "name": "Borne Kerkenah 2",
+    "governorate": "Sfax",
+    "delegation": "Kerkenah",
+    "locality": "Kerkenah (Ouled Kacem)",
+    "lat": 34.7264,
+    "lng": 11.1514,
+    "powerKw": 22
+  },
+  {
+    "id": "st-128",
+    "name": "Borne Sidi Bouzid Ouest 1",
+    "governorate": "Sidi Bouzid",
+    "delegation": "Sidi Bouzid Ouest",
+    "locality": "Sidi Bouzid Ouest (El Mlikette)",
+    "lat": 35.0372,
+    "lng": 9.4853,
+    "powerKw": 50
+  },
+  {
+    "id": "st-129",
+    "name": "Borne Sidi Bouzid Ouest 2",
+    "governorate": "Sidi Bouzid",
+    "delegation": "Sidi Bouzid Ouest",
+    "locality": "Sidi Bouzid Ouest (Ettouansia)",
+    "lat": 35.0372,
+    "lng": 9.4853,
+    "powerKw": 50
+  },
+  {
+    "id": "st-130",
+    "name": "Borne Menzel Bouzaiene 1",
+    "governorate": "Sidi Bouzid",
+    "delegation": "Menzel Bouzaiene",
+    "locality": "Menzel Bouzaiene (Khorchef)",
+    "lat": 34.8039,
+    "lng": 9.0311,
+    "powerKw": 50
+  },
+  {
+    "id": "st-131",
+    "name": "Borne Ouled Haffouz 1",
+    "governorate": "Sidi Bouzid",
+    "delegation": "Ouled Haffouz",
+    "locality": "Ouled Haffouz (Sidi Ellafi 1)",
+    "lat": 35.2256,
+    "lng": 9.7317,
+    "powerKw": 50
+  },
+  {
+    "id": "st-132",
+    "name": "Borne Siliana Sud 1",
+    "governorate": "Siliana",
+    "delegation": "Siliana Sud",
+    "locality": "Siliana Sud (Sidi Ameur)",
+    "lat": 36.0833,
+    "lng": 9.3667,
+    "powerKw": 50
+  },
+  {
+    "id": "st-133",
+    "name": "Borne Siliana Sud 2",
+    "governorate": "Siliana",
+    "delegation": "Siliana Sud",
+    "locality": "Siliana Sud (Ain El Jouza)",
+    "lat": 36.0833,
+    "lng": 9.3667,
+    "powerKw": 50
+  },
+  {
+    "id": "st-134",
+    "name": "Borne Rohia 1",
+    "governorate": "Siliana",
+    "delegation": "Rohia",
+    "locality": "Rohia (Hebabsa Sud)",
+    "lat": 35.55,
+    "lng": 9,
+    "powerKw": 50
+  },
+  {
+    "id": "st-135",
+    "name": "Borne Sousse Ville 1",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Cheminots)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 50
+  },
+  {
+    "id": "st-136",
+    "name": "Borne Sousse Ville 2",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Khedher)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 50
+  },
+  {
+    "id": "st-137",
+    "name": "Borne Sousse Ville 3",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Sousse)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 50
+  },
+  {
+    "id": "st-138",
+    "name": "Borne Sousse Ville 4",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Boukhzar)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 50
+  },
+  {
+    "id": "st-139",
+    "name": "Borne Sousse Ville 5",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Militaire)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 150
+  },
+  {
+    "id": "st-140",
+    "name": "Borne Sousse Ville 6",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Khedher)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 50
+  },
+  {
+    "id": "st-141",
+    "name": "Borne Sousse Ville 7",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Hadrumette)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 150
+  },
+  {
+    "id": "st-142",
+    "name": "Borne Sousse Ville 8",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Hadrumette)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 150
+  },
+  {
+    "id": "st-143",
+    "name": "Borne Sousse Ville 9",
+    "governorate": "Sousse",
+    "delegation": "Sousse Ville",
+    "locality": "Sousse Ville (Cite Militaire)",
+    "lat": 35.8269,
+    "lng": 10.63,
+    "powerKw": 50
+  },
+  {
+    "id": "st-144",
+    "name": "Borne Kalaa El Kebira 1",
+    "governorate": "Sousse",
+    "delegation": "Kalaa El Kebira",
+    "locality": "Kalaa El Kebira (Cite Ennouzha 2)",
+    "lat": 35.8697,
+    "lng": 10.5544,
+    "powerKw": 50
+  },
+  {
+    "id": "st-145",
+    "name": "Borne Enfidha 1",
+    "governorate": "Sousse",
+    "delegation": "Enfidha",
+    "locality": "Enfidha (Cite 7 Novembre)",
+    "lat": 36.1353,
+    "lng": 10.3817,
+    "powerKw": 50
+  },
+  {
+    "id": "st-146",
+    "name": "Borne Sidi El Heni 1",
+    "governorate": "Sousse",
+    "delegation": "Sidi El Heni",
+    "locality": "Sidi El Heni (Kroussia)",
+    "lat": 35.6756,
+    "lng": 10.3106,
+    "powerKw": 50
+  },
+  {
+    "id": "st-147",
+    "name": "Borne Msaken 1",
+    "governorate": "Sousse",
+    "delegation": "Msaken",
+    "locality": "Msaken (Cite Rached El Ouertani)",
+    "lat": 35.7275,
+    "lng": 10.5803,
+    "powerKw": 150
+  },
+  {
+    "id": "st-148",
+    "name": "Borne Hammam Sousse 1",
+    "governorate": "Sousse",
+    "delegation": "Hammam Sousse",
+    "locality": "Hammam Sousse (Cite De La Plage 1)",
+    "lat": 35.8592,
+    "lng": 10.59,
+    "powerKw": 22
+  },
+  {
+    "id": "st-149",
+    "name": "Borne Enfidha 2",
+    "governorate": "Sousse",
+    "delegation": "Enfidha",
+    "locality": "Enfidha (Essmaidia)",
+    "lat": 36.1353,
+    "lng": 10.3817,
+    "powerKw": 150
+  },
+  {
+    "id": "st-150",
+    "name": "Borne Sidi Bou Ali 1",
+    "governorate": "Sousse",
+    "delegation": "Sidi Bou Ali",
+    "locality": "Sidi Bou Ali (Menzel Gare)",
+    "lat": 35.9833,
+    "lng": 10.4667,
+    "powerKw": 50
+  },
+  {
+    "id": "st-151",
+    "name": "Borne Tataouine Sud 1",
+    "governorate": "Tataouine",
+    "delegation": "Tataouine Sud",
+    "locality": "Tataouine Sud (Cite Du President)",
+    "lat": 32.9297,
+    "lng": 10.4514,
+    "powerKw": 50
+  },
+  {
+    "id": "st-152",
+    "name": "Borne Tataouine Sud 2",
+    "governorate": "Tataouine",
+    "delegation": "Tataouine Sud",
+    "locality": "Tataouine Sud (Cite Du President)",
+    "lat": 32.9297,
+    "lng": 10.4514,
+    "powerKw": 150
+  },
+  {
+    "id": "st-153",
+    "name": "Borne Tataouine Nord 1",
+    "governorate": "Tataouine",
+    "delegation": "Tataouine Nord",
+    "locality": "Tataouine Nord (Oued El Ghar)",
+    "lat": 32.9297,
+    "lng": 10.4514,
+    "powerKw": 22
+  },
+  {
+    "id": "st-154",
+    "name": "Borne Tozeur 1",
+    "governorate": "Tozeur",
+    "delegation": "Tozeur",
+    "locality": "Tozeur (Cite Cnrps)",
+    "lat": 33.9197,
+    "lng": 8.1336,
+    "powerKw": 22
+  },
+  {
+    "id": "st-155",
+    "name": "Borne Tozeur 2",
+    "governorate": "Tozeur",
+    "delegation": "Tozeur",
+    "locality": "Tozeur (Essoualmia)",
+    "lat": 33.9197,
+    "lng": 8.1336,
+    "powerKw": 22
+  },
+  {
+    "id": "st-156",
+    "name": "Borne Degueche 1",
+    "governorate": "Tozeur",
+    "delegation": "Degueche",
+    "locality": "Degueche (Cite Logement Presidentiel)",
+    "lat": 33.9719,
+    "lng": 8.2181,
+    "powerKw": 50
+  },
+  {
+    "id": "st-157",
+    "name": "Borne Tameghza 1",
+    "governorate": "Tozeur",
+    "delegation": "Tameghza",
+    "locality": "Tameghza (Dhafria)",
+    "lat": 34.3833,
+    "lng": 7.95,
+    "powerKw": 50
+  },
+  {
+    "id": "st-158",
+    "name": "Borne La Marsa 1",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite El Moustakbel (Sidi Daoud))",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-159",
+    "name": "Borne La Marsa 2",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite El Hana)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 22
+  },
+  {
+    "id": "st-160",
+    "name": "Borne La Marsa 3",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite Afh)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-161",
+    "name": "Borne La Marsa 4",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Berge Du Lac)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 22
+  },
+  {
+    "id": "st-162",
+    "name": "Borne La Marsa 5",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite El Moustakbel (Sidi Daoud))",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-163",
+    "name": "Borne La Marsa 6",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite Erriadh)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 150
+  },
+  {
+    "id": "st-164",
+    "name": "Borne La Marsa 7",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite Des Vergers)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 150
+  },
+  {
+    "id": "st-165",
+    "name": "Borne La Marsa 8",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite El Moustakbel (La Marsa))",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-166",
+    "name": "Borne La Marsa 9",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite Des Juges 2)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-167",
+    "name": "Borne La Marsa 10",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite Essirene)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-168",
+    "name": "Borne La Marsa 11",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite El Fateh)",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 150
+  },
+  {
+    "id": "st-169",
+    "name": "Borne La Marsa 12",
+    "governorate": "Tunis",
+    "delegation": "La Marsa",
+    "locality": "La Marsa (Cite El Moustakbel (La Marsa))",
+    "lat": 36.8775,
+    "lng": 10.3275,
+    "powerKw": 50
+  },
+  {
+    "id": "st-170",
+    "name": "Borne El Hrairia 1",
+    "governorate": "Tunis",
+    "delegation": "El Hrairia",
+    "locality": "El Hrairia (Cite Bougatfa 1)",
+    "lat": 36.7833,
+    "lng": 10.1,
+    "powerKw": 50
+  },
+  {
+    "id": "st-171",
+    "name": "Borne La Medina 1",
+    "governorate": "Tunis",
+    "delegation": "La Medina",
+    "locality": "La Medina (El Taoufik)",
+    "lat": 36.7981,
+    "lng": 10.1803,
+    "powerKw": 50
+  },
+  {
+    "id": "st-172",
+    "name": "Borne Ettahrir 1",
+    "governorate": "Tunis",
+    "delegation": "Ettahrir",
+    "locality": "Ettahrir (Cite Essadik)",
+    "lat": 36.8344,
+    "lng": 10.1431,
+    "powerKw": 22
+  },
+  {
+    "id": "st-173",
+    "name": "Borne Cite El Khadra 1",
+    "governorate": "Tunis",
+    "delegation": "Cite El Khadra",
+    "locality": "Cite El Khadra (Cite El Khadra)",
+    "lat": 36.8319,
+    "lng": 10.1942,
+    "powerKw": 50
+  },
+  {
+    "id": "st-174",
+    "name": "Borne Bab Souika 1",
+    "governorate": "Tunis",
+    "delegation": "Bab Souika",
+    "locality": "Bab Souika (Bab El Alouj)",
+    "lat": 36.8,
+    "lng": 10.1667,
+    "powerKw": 50
+  },
+  {
+    "id": "st-175",
+    "name": "Borne Sidi Hassine 1",
+    "governorate": "Tunis",
+    "delegation": "Sidi Hassine",
+    "locality": "Sidi Hassine (Borj Chakir)",
+    "lat": 36.7833,
+    "lng": 10.0667,
+    "powerKw": 150
+  },
+  {
+    "id": "st-176",
+    "name": "Borne Ettahrir 2",
+    "governorate": "Tunis",
+    "delegation": "Ettahrir",
+    "locality": "Ettahrir (Ettahrir 3)",
+    "lat": 36.8344,
+    "lng": 10.1431,
+    "powerKw": 50
+  },
+  {
+    "id": "st-177",
+    "name": "Borne Bab Bhar 1",
+    "governorate": "Tunis",
+    "delegation": "Bab Bhar",
+    "locality": "Bab Bhar (Taieb El M'hiri)",
+    "lat": 36.7981,
+    "lng": 10.1803,
+    "powerKw": 150
+  },
+  {
+    "id": "st-178",
+    "name": "Borne Sidi Hassine 2",
+    "governorate": "Tunis",
+    "delegation": "Sidi Hassine",
+    "locality": "Sidi Hassine (Jayara)",
+    "lat": 36.7833,
+    "lng": 10.0667,
+    "powerKw": 150
+  },
+  {
+    "id": "st-179",
+    "name": "Borne Jebel Jelloud 1",
+    "governorate": "Tunis",
+    "delegation": "Jebel Jelloud",
+    "locality": "Jebel Jelloud (El Sebkha)",
+    "lat": 36.7667,
+    "lng": 10.1833,
+    "powerKw": 50
+  },
+  {
+    "id": "st-180",
+    "name": "Borne Zaghouan 1",
+    "governorate": "Zaghouan",
+    "delegation": "Zaghouan",
+    "locality": "Zaghouan (Bir Halima)",
+    "lat": 36.4025,
+    "lng": 10.1431,
+    "powerKw": 22
+  },
+  {
+    "id": "st-181",
+    "name": "Borne Zaghouan 2",
+    "governorate": "Zaghouan",
+    "delegation": "Zaghouan",
+    "locality": "Zaghouan (Hammam Jedidi)",
+    "lat": 36.4025,
+    "lng": 10.1431,
+    "powerKw": 50
+  },
+  {
+    "id": "st-182",
+    "name": "Borne El Fahs 1",
+    "governorate": "Zaghouan",
+    "delegation": "El Fahs",
+    "locality": "El Fahs (Gherifat)",
+    "lat": 36.3747,
+    "lng": 9.9017,
+    "powerKw": 22
+  },
+  {
+    "id": "st-183",
+    "name": "Borne Ennadhour 1",
+    "governorate": "Zaghouan",
+    "delegation": "Ennadhour",
+    "locality": "Ennadhour (Dhorbania)",
+    "lat": 36.2333,
+    "lng": 10.1,
+    "powerKw": 22
+  }
+]

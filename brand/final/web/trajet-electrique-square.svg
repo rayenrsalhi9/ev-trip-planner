@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>Trajet Électrique</title><g transform="translate(10.37 10.37) scale(0.919)">
+
+<g fill="none" stroke="#007afc" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M 166 44 L 82 128 L 174 128 L 90 212"/>
+</g>
+<circle cx="166" cy="44" r="33" fill="#007afc"/>
+<circle cx="90" cy="212" r="33" fill="#007afc"/>
+</g></svg>
