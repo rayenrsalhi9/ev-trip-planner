@@ -22,12 +22,13 @@ export default function StationList({
 
   return (
     <section className="card">
-      <h2 className="text-[22px] font-bold">
-        Bornes sur le trajet ({planned.corridor.length})
-      </h2>
+      <div className="flex items-center justify-between">
+        <h2 className="text-[20px] font-medium">Bornes sur le trajet</h2>
+        <span className="text-xs tabular-nums text-muted">{planned.corridor.length}</span>
+      </div>
 
       {planned.corridor.length === 0 ? (
-        <p className="mt-3 text-sm text-body">
+        <p className="mt-4 text-sm text-body">
           Aucune borne à moins de {CORRIDOR_KM} km de ce trajet.
         </p>
       ) : (

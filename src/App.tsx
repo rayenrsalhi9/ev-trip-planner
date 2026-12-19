@@ -5,6 +5,7 @@ import MapView from './components/MapView'
 import StationList from './components/StationList'
 import TripForm from './components/TripForm'
 import VerdictBanner from './components/VerdictBanner'
+import logo from './assets/brand/logo-horizontal-color.svg'
 import { tripCheck } from './lib/battery'
 import { findCorridorStations } from './lib/corridor'
 import { loadAppData } from './lib/data'
@@ -98,14 +99,19 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-white">
-      <header className="sticky top-0 z-40 h-[63px] border-b border-rule bg-white/77 backdrop-blur">
-        <div className="mx-auto flex h-full max-w-[1440px] items-center gap-3 px-4 lg:px-[43.2px]">
-          <h1 className="text-[19px] font-bold text-ink">Trajet Électrique</h1>
-          <span className="badge">Tunisie</span>
+    <div className="min-h-screen bg-wash">
+      <header className="app-header sticky top-0 z-40 h-16 border-b border-rule">
+        <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-4 lg:px-8">
+          <a href="./" aria-label="Trajet Électrique — Accueil" className="inline-flex items-center">
+            <img src={logo} alt="" className="h-9 w-auto" />
+          </a>
+          <div className="flex items-center gap-2 text-sm text-body">
+            <span className="h-2 w-2 rounded-full border border-white bg-action shadow-[0_0_0_1px_rgba(0,122,252,0.18)]" />
+            Tunisie
+          </div>
         </div>
       </header>
-      <main className="mx-auto grid max-w-[1440px] grid-cols-1 items-start gap-4 px-4 py-6 lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-6 lg:px-[43.2px]">
+      <main className="mx-auto grid max-w-[1440px] grid-cols-1 items-start gap-4 px-4 py-4 lg:grid-cols-[392px_minmax(0,1fr)] lg:gap-6 lg:px-8 lg:py-6">
         <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-6">
           <CarCard car={data.car} soc={soc} onSocChange={setSoc} />
           <TripForm
@@ -149,7 +155,7 @@ export default function App() {
             </div>
           )}
         </div>
-        <section className="media-stage isolate order-[5] h-[380px] w-full min-w-0 lg:sticky lg:top-[87px] lg:order-none lg:col-start-2 lg:row-start-1 lg:h-[calc(100vh-63px-48px)] lg:min-h-[520px]">
+        <section className="media-stage isolate order-[5] h-[380px] w-full min-w-0 lg:sticky lg:top-[88px] lg:order-none lg:col-start-2 lg:row-start-1 lg:h-[calc(100vh-64px-48px)] lg:min-h-[520px]">
           <MapView
             places={data.municipalities.places}
             localities={data.municipalities.localities}

@@ -26,25 +26,25 @@ export default function CarCard({ car, soc, onSocChange }: CarCardProps) {
 
   return (
     <section className="card">
-      <div className="media-stage">
+      <div className="media-stage flex h-[180px] items-center justify-center">
         <img
           src={view.src}
           alt={`BYD Dolphin Surf — ${view.label}`}
-          className="max-h-44 w-full object-contain"
+          className="h-[176px] w-full object-contain"
         />
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-3 grid grid-cols-4 overflow-hidden rounded-lg border border-control-edge bg-wash">
         {views.map((item, index) => (
           <button
             key={item.label}
             type="button"
             aria-pressed={index === viewIndex}
             onClick={() => setViewIndex(index)}
-            className={`h-8 rounded-full border px-3 text-xs font-medium transition-colors ${
+            className={`h-9 border-r border-control-edge px-1 text-xs font-medium transition-colors last:border-r-0 ${
               index === viewIndex
-                ? 'border-ink bg-ink text-white'
-                : 'border-control-edge bg-white text-ink hover:border-ink'
+                ? 'bg-ink text-white'
+                : 'bg-white text-body hover:bg-wash'
             }`}
           >
             {item.label}
@@ -52,18 +52,28 @@ export default function CarCard({ car, soc, onSocChange }: CarCardProps) {
         ))}
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center gap-2">
-        <h2 className="text-[22px] font-bold">{car.label}</h2>
-        <span className="badge">Batterie {car.chemistry}</span>
+      <div className="mt-5 flex items-start justify-between gap-4">
+        <div>
+          <p className="text-xs text-muted">Véhicule</p>
+          <h2 className="mt-1 text-[20px] font-medium">{car.label}</h2>
+        </div>
+        <span className="badge shrink-0">{car.chemistry}</span>
       </div>
 
-      <p className="mt-5 text-[56px] font-bold leading-none tracking-[-0.01em] text-ink">
-        {formatPercent(soc)}
-      </p>
-      <p className="mt-2 text-sm text-body">Charge actuelle de la batterie</p>
-      <p className="mt-1 text-body">
-        Autonomie estimée : {formatKm(rangeKm(car, soc))}
-      </p>
+      <div className="mt-5 grid grid-cols-[1fr_1fr] border-y border-rule py-4">
+        <div className="border-r border-rule pr-4">
+          <p className="text-xs text-muted">Charge</p>
+          <p className="mt-1 text-[32px] font-medium leading-none tabular-nums text-ink">
+            {formatPercent(soc)}
+          </p>
+        </div>
+        <div className="pl-4">
+          <p className="text-xs text-muted">Autonomie</p>
+          <p className="mt-1 text-[32px] font-medium leading-none tabular-nums text-ink">
+            {formatKm(rangeKm(car, soc))}
+          </p>
+        </div>
+      </div>
 
       <div
         className="mt-4 h-2 overflow-hidden rounded-full bg-stage-shade"

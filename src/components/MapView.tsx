@@ -33,7 +33,7 @@ function cityLabelIcon(place: Place): L.DivIcon {
     transform: 'translate(-50%, -50%)',
     background: WHITE,
     border: `1px solid ${BORDER}`,
-    borderRadius: '100px',
+    borderRadius: '6px',
     padding: '2px 8px',
     color: INK,
     fontSize: '12px',
@@ -83,12 +83,12 @@ function endpointIcon(letter: string, label: string, background: string): L.DivI
     width: '28px',
     height: '28px',
     boxSizing: 'border-box',
-    borderRadius: '50%',
+    borderRadius: '8px',
     background,
     border: `2px solid ${WHITE}`,
     color: WHITE,
     fontSize: '13px',
-    fontWeight: '700',
+    fontWeight: '500',
     lineHeight: '1',
     boxShadow: MARKER_SHADOW,
   })
@@ -102,7 +102,7 @@ function endpointIcon(letter: string, label: string, background: string): L.DivI
     transform: 'translateY(-50%)',
     background: WHITE,
     border: `1px solid ${BORDER}`,
-    borderRadius: '100px',
+    borderRadius: '6px',
     padding: '2px 8px',
     color: INK,
     fontSize: '12px',
@@ -132,12 +132,12 @@ function stationIcon(stopIndex: number | undefined): L.DivIcon {
     width: '28px',
     height: '28px',
     boxSizing: 'border-box',
-    borderRadius: '50%',
+    borderRadius: '8px',
     background: recommended ? WARNING_TEXT : WHITE,
     border: `2px solid ${recommended ? WARNING_TEXT : ACTION}`,
     color: recommended ? WHITE : ACTION,
     fontSize: '12px',
-    fontWeight: '700',
+    fontWeight: '500',
     lineHeight: '1',
     boxShadow: MARKER_SHADOW,
   })
@@ -379,11 +379,26 @@ export default function MapView({
   }, [activeStationId])
 
   return (
-    <div
-      ref={mapRef}
-      className="h-full w-full"
-      role="region"
-      aria-label="Carte du trajet"
-    />
+    <div className="relative h-full w-full">
+      <div
+        ref={mapRef}
+        className="h-full w-full"
+        role="region"
+        aria-label="Carte du trajet"
+      />
+      {planned && (
+        <div className="pointer-events-none absolute bottom-4 left-4 right-4 flex items-end justify-between rounded-lg border border-rule bg-white/95 px-3 py-2 shadow-lift lg:right-auto lg:min-w-[280px]">
+          <div className="min-w-0">
+            <p className="text-xs text-muted">Itinéraire</p>
+            <p className="mt-0.5 truncate text-sm font-medium text-ink">
+              {planned.from.name} → {planned.to.name}
+            </p>
+          </div>
+          <span className="ml-4 shrink-0 text-sm font-medium tabular-nums text-ink">
+            {formatKm(planned.route.distanceKm)}
+          </span>
+        </div>
+      )}
+    </div>
   )
 }

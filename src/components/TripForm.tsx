@@ -26,18 +26,21 @@ export default function TripForm({
 }: TripFormProps) {
   return (
     <section className="card">
-      <h2 className="text-[22px] font-bold">Planifier un trajet</h2>
+      <div className="flex items-center justify-between">
+        <h2 className="text-[20px] font-medium">Planifier un trajet</h2>
+        <span className="text-xs text-muted">Étapes 1–2</span>
+      </div>
 
-      <div className="mt-4">
+      <div className="mt-5">
         <PlacePicker label="Départ" places={places} value={from} onChange={onFromChange} />
       </div>
 
-      <div className="my-1 flex justify-end">
+      <div className="-my-1 flex justify-end pr-1">
         <button
           type="button"
           aria-label="Inverser le départ et la destination"
           onClick={onSwap}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-secondary-edge bg-white text-ink hover:border-ink"
+          className="relative z-10 flex h-9 w-9 items-center justify-center rounded-lg border border-control-edge bg-white text-body shadow-[0_1px_2px_rgba(51,57,67,0.06)] hover:border-ink hover:text-ink"
         >
           <svg
             viewBox="0 0 24 24"

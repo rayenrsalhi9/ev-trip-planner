@@ -109,7 +109,7 @@ export default function PlacePicker({ label, places, value, onChange }: PlacePic
         }}
         onKeyDown={handleKeyDown}
         onBlur={close}
-        className="mt-1 h-11 w-full rounded-lg border border-control-edge bg-white pl-3 pr-10 text-[15px] text-ink focus:border-action"
+        className="mt-2 h-11 w-full rounded-lg border border-control-edge bg-white pl-3 pr-10 text-[15px] text-ink focus:border-action"
       />
       {value && (
         <button
@@ -139,7 +139,7 @@ export default function PlacePicker({ label, places, value, onChange }: PlacePic
               {(index === 0 || results[index - 1].governorate !== place.governorate) && (
                 <li
                   role="presentation"
-                  className="px-3 pb-1 pt-2 text-xs font-medium uppercase tracking-[0.1em] text-body/60"
+                  className="px-3 pb-1 pt-2 text-xs font-medium text-muted"
                 >
                   {place.governorate}
                 </li>

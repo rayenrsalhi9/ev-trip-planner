@@ -39,7 +39,7 @@ export default function VerdictBanner({ result, reservePercent }: VerdictBannerP
     <div
       role="status"
       aria-live="polite"
-      className={`flex gap-3 rounded-xl border p-4 ${STYLES[result.verdict]}`}
+      className={`flex items-start gap-3 rounded-xl border p-4 ${STYLES[result.verdict]}`}
     >
       <svg
         viewBox="0 0 24 24"
@@ -56,8 +56,8 @@ export default function VerdictBanner({ result, reservePercent }: VerdictBannerP
         ))}
       </svg>
       <div>
-        <p className="font-bold">{title}</p>
-        <p className="mt-1 text-sm">{detail}</p>
+        <p className="text-[15px] font-medium">{title}</p>
+        <p className="mt-1 text-sm leading-5">{detail}</p>
         {result.lowStartWarning && (
           <p className="mt-1 text-sm">
             Charge de départ sous la réserve de {reservePercent} %.
