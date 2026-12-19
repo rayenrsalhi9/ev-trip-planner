@@ -45,7 +45,7 @@ npx tsx scripts/generate-data.ts
 
 Le script récupère un instantané des municipalités depuis `https://tn-municipality-api.vercel.app` (l'API n'est jamais appelée à l'exécution), puis génère de façon déterministe (graine `20261217`) 183 stations de recharge **fictives** réparties par gouvernorat.
 
-> ⚠️ Les stations et leurs caractéristiques (puissance, prix, disponibilité) sont inventées pour la démonstration. Ne les utilisez pas pour planifier un vrai trajet.
+> ⚠️ Les stations et leurs caractéristiques (emplacement, puissance) sont inventées pour la démonstration. Ne les utilisez pas pour planifier un vrai trajet.
 
 ## Design
 
