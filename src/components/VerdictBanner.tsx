@@ -32,7 +32,7 @@ export default function VerdictBanner({ result, reservePercent }: VerdictBannerP
   } else {
     title = 'Trajet impossible avec cette charge'
     const reachable = (result.failure?.fromProgressKm ?? 0) + (result.failure?.reachableKm ?? 0)
-    detail = `Aucune borne atteignable avant la réserve de ${reservePercent} %. Vous pouvez parcourir ≈ ${formatKm(reachable)} avec ce niveau de charge.`
+    detail = `Impossible d’atteindre la destination avant la réserve de ${reservePercent} %. En tenant compte des recharges intermédiaires, vous pouvez parcourir ≈ ${formatKm(reachable)} avec cette charge.`
   }
 
   return (

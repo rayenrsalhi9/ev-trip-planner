@@ -11,6 +11,7 @@ interface MapViewProps {
   planned: PlannedTrip | null
   result: TripCheckResult | null
   activeStationId: string | null
+  stationActivation: number
   onStationSelect: (id: string) => void
 }
 
@@ -196,6 +197,7 @@ export default function MapView({
   planned,
   result,
   activeStationId,
+  stationActivation,
   onStationSelect,
 }: MapViewProps) {
   const mapRef = useRef<HTMLDivElement>(null)
@@ -376,7 +378,7 @@ export default function MapView({
     if (!map || !marker) return
     marker.openPopup()
     map.panTo(marker.getLatLng(), { animate: true })
-  }, [activeStationId])
+  }, [activeStationId, stationActivation])
 
   return (
     <div className="relative h-full w-full">

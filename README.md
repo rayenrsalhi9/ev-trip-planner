@@ -6,11 +6,11 @@ Application web statique en français pour planifier un trajet entre deux locali
 
 ## Fonctionnalités
 
-- Sélection du départ et de l'arrivée parmi les municipalités tunisiennes (nom latin + sous-titre arabe), avec recherche insensible aux accents, à la casse et à l'écriture arabe.
+- Sélection du départ et de l'arrivée parmi les délégations tunisiennes (nom latin + sous-titre arabe), avec recherche insensible aux accents, à la casse et à l'écriture arabe.
 - Carte de la BYD Dolphin Surf : batterie lithium-ion 43,2 kWh, consommation 13,4 kWh/100 km, réserve de 10 %, et curseur de charge de départ (60 % par défaut) qui recalcule le verdict en direct.
 - Itinéraire routier réel via OSRM (distance et tracé GeoJSON), sans fausse distance en cas d'erreur.
 - Verdict en trois états : trajet direct, arrêts de recharge nécessaires, ou trajet impossible — avec avertissement si la charge de départ est sous la réserve.
-- Itinéraire détaillé (charge cible arrondie à 5 %, temps de recharge arrondi à 5 min) et liste des stations recommandées triées le long du corridor.
+- Itinéraire détaillé (charge cible arrondie à 5 %, temps de recharge arrondi à 5 min) et liste de toutes les stations du corridor, avec les arrêts recommandés identifiés.
 - Carte Leaflet avec fond OpenStreetMap, tracé de la route, stations et mise en évidence de l'étape active.
 - Interface responsive, navigation clavier et libellés ARIA en français.
 

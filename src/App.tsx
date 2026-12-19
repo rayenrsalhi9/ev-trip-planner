@@ -22,19 +22,31 @@ export default function App() {
   const [planError, setPlanError] = useState<string | null>(null)
   const [planned, setPlanned] = useState<PlannedTrip | null>(null)
   const [activeStationId, setActiveStationId] = useState<string | null>(null)
+  const [stationActivation, setStationActivation] = useState(0)
   const requestIdRef = useRef(0)
+  const loadIdRef = useRef(0)
 
   const load = useCallback(() => {
+    const id = ++loadIdRef.current
     setDataError(false)
     loadAppData()
       .then((loaded) => {
+        if (id !== loadIdRef.current) return
+        setDataError(false)
         setData(loaded)
         setSoc(loaded.car.defaultSoc)
       })
-      .catch(() => setDataError(true))
+      .catch(() => {
+        if (id === loadIdRef.current) setDataError(true)
+      })
   }, [])
 
-  useEffect(load, [load])
+  useEffect(() => {
+    load()
+    return () => {
+      loadIdRef.current++
+    }
+  }, [load])
 
   const canPlan = Boolean(from && to && from.id !== to.id)
 
@@ -62,6 +74,11 @@ export default function App() {
   const handleSwap = () => {
     setFrom(to)
     setTo(from)
+  }
+
+  const handleStationSelect = (id: string) => {
+    setActiveStationId(id)
+    setStationActivation((value) => value + 1)
   }
 
   const result = useMemo(
@@ -149,7 +166,7 @@ export default function App() {
                   planned={planned}
                   result={result}
                   activeStationId={activeStationId}
-                  onStationSelect={setActiveStationId}
+                  onStationSelect={handleStationSelect}
                 />
               </div>
             </div>
@@ -162,7 +179,8 @@ export default function App() {
             planned={planned}
             result={result}
             activeStationId={activeStationId}
-            onStationSelect={setActiveStationId}
+            stationActivation={stationActivation}
+            onStationSelect={handleStationSelect}
           />
         </section>
       </main>

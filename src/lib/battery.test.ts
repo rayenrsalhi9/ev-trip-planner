@@ -126,6 +126,19 @@ describe('tripCheck', () => {
     expect(result.finalArrivalSoc).toBeCloseTo(30 - r * 54, 6)
   })
 
+  it('subtracts the lateral detour from reachable route progress', () => {
+    const result = tripCheck({
+      distanceKm: 500,
+      corridor: [cs('s', 100, 20, 50)],
+      car,
+      startSoc: 100,
+    })
+
+    expect(result.verdict).toBe('impossible')
+    expect(result.failure?.fromProgressKm).toBe(100)
+    expect(result.failure?.reachableKm).toBeCloseTo(90 / r - 20, 6)
+  })
+
   it('warns and fails when the start charge is below the reserve', () => {
     const low = tripCheck({ distanceKm: 20, corridor: [], car, startSoc: 5 })
     expect(low.lowStartWarning).toBe(true)

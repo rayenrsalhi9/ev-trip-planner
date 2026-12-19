@@ -138,7 +138,7 @@ function greedyFailure(
     if (!best) {
       return {
         fromProgressKm: cur.progressKm,
-        reachableKm: Math.max(0, (avail - reserve) / ratePerKm),
+        reachableKm: Math.max(0, (avail - reserve) / ratePerKm - cur.lateralKm),
       }
     }
     cur = best
