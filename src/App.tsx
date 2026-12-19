@@ -157,6 +157,10 @@ export default function App() {
           <MapView
             places={data.municipalities.places}
             localities={data.municipalities.localities}
+            planned={planned}
+            result={result}
+            activeStationId={activeStationId}
+            onStationSelect={setActiveStationId}
           />
         </section>
       </main>
