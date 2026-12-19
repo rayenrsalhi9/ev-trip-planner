@@ -2,7 +2,7 @@
 
 Application web statique en français pour planifier un trajet entre deux localités tunisiennes avec une voiture électrique **BYD Dolphin Surf**, visualiser sa batterie lithium-ion et obtenir des arrêts de recharge recommandés sur un vrai tracé routier.
 
-**Démo en ligne :** _à venir_
+**Démo en ligne :** [https://rayenrsalhi9.github.io/ev-trip-planner/](https://rayenrsalhi9.github.io/ev-trip-planner/)
 
 ## Fonctionnalités
 
